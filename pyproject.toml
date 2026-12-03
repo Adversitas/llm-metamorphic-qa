@@ -1,0 +1,32 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "metaqa"
+version = "0.1.0"
+description = "Metamorphic testing of a local-LLM RAG reader on French PIAF questions, with a McNemar regression gate for CI."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+models = ["torch>=2.2", "transformers>=4.45", "pandas>=2.0", "pyarrow>=14"]
+dev = ["pytest>=8.0", "ruff>=0.5"]
+
+[project.scripts]
+metaqa = "metaqa.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/metaqa"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

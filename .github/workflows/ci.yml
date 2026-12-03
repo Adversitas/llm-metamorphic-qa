@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - run: pip install -e ".[dev]"
+      - run: ruff check .
+      - run: ruff format --check .
+      - run: pytest -q
+      - name: Recompute every reported number from the committed verdicts
+        run: metaqa check >> "$GITHUB_STEP_SUMMARY"
+      - name: Regression gate demo (the prompt change must be caught)
+        run: |
+          metaqa gate results/runs/q05-strict.verdicts.jsonl results/runs/q15-strict.verdicts.jsonl
+          if metaqa gate results/runs/q15-strict.verdicts.jsonl results/runs/q15-lenient.verdicts.jsonl; then
+            echo "expected the lenient prompt to fail the gate"; exit 1
+          fi

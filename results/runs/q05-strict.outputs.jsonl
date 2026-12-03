@@ -1,0 +1,1800 @@
+{"case_id": "p140295203566072", "transform": "source", "output": "380 000"}
+{"case_id": "p140295203566072", "transform": "shuffle", "output": "380 000"}
+{"case_id": "p140295203566072", "transform": "distractors", "output": "380 000"}
+{"case_id": "p140295203566072", "transform": "noisy_q", "output": "la population totale était de 380 000 personnes"}
+{"case_id": "p140295203566072", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203566072", "transform": "counterfact", "output": "13%", "expected": "613 333 personnes"}
+{"case_id": "p140295203676808", "transform": "source", "output": "L'Inter"}
+{"case_id": "p140295203676808", "transform": "shuffle", "output": "L'Inter"}
+{"case_id": "p140295203676808", "transform": "distractors", "output": "L'Inter"}
+{"case_id": "p140295203676808", "transform": "noisy_q", "output": "1818"}
+{"case_id": "p140295203676808", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203676808", "transform": "counterfact", "output": "l'inter", "expected": "à bord"}
+{"case_id": "p140295201971080", "transform": "source", "output": "rues d'une ville"}
+{"case_id": "p140295201971080", "transform": "shuffle", "output": "rues d'une ville"}
+{"case_id": "p140295201971080", "transform": "distractors", "output": "rue de la cité"}
+{"case_id": "p140295201971080", "transform": "noisy_q", "output": "d'une ville totalement désertée"}
+{"case_id": "p140295201971080", "transform": "drop_gold", "output": "Poudlard"}
+{"case_id": "p140295201971080", "transform": "counterfact", "output": "Akkadéni", "expected": "en akkadien"}
+{"case_id": "p140295223112184", "transform": "source", "output": "la nouvelle lune"}
+{"case_id": "p140295223112184", "transform": "shuffle", "output": "la nouvelle lune"}
+{"case_id": "p140295223112184", "transform": "distractors", "output": "la nouvelle lune"}
+{"case_id": "p140295223112184", "transform": "noisy_q", "output": "lunettes"}
+{"case_id": "p140295223112184", "transform": "drop_gold", "output": "Inconnu"}
+{"case_id": "p140295223112184", "transform": "counterfact", "output": "lune", "expected": "la musique tzigane"}
+{"case_id": "p140295223283856", "transform": "source", "output": "Le nouveau général est Burgoyne"}
+{"case_id": "p140295223283856", "transform": "shuffle", "output": "Le nouveau général est Piquet"}
+{"case_id": "p140295223283856", "transform": "distractors", "output": "Le nouveau général est Burgoyne"}
+{"case_id": "p140295223283856", "transform": "noisy_q", "output": "Le général Burgoyne"}
+{"case_id": "p140295223283856", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295223283856", "transform": "counterfact", "output": "Claude Vorilhon", "expected": "Claude Vorilhon"}
+{"case_id": "p140295201942768", "transform": "source", "output": "2 ans"}
+{"case_id": "p140295201942768", "transform": "shuffle", "output": "2 ans"}
+{"case_id": "p140295201942768", "transform": "distractors", "output": "2"}
+{"case_id": "p140295201942768", "transform": "noisy_q", "output": "un an"}
+{"case_id": "p140295201942768", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295201942768", "transform": "counterfact", "output": "10 mois", "expected": "pour avoir servi de mentor à Daphne du Maurie"}
+{"case_id": "p140295203678392", "transform": "source", "output": "Roma"}
+{"case_id": "p140295203678392", "transform": "shuffle", "output": "FC Internazionale"}
+{"case_id": "p140295203678392", "transform": "distractors", "output": "L'Inter avait le record du nombre de victoire d'affilée en Serie A avant que le FC Internaz"}
+{"case_id": "p140295203678392", "transform": "noisy_q", "output": "l'inter"}
+{"case_id": "p140295203678392", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203678392", "transform": "counterfact", "output": "l'Inter", "expected": "argent"}
+{"case_id": "p140295202614512", "transform": "source", "output": "Les audiences de l'émission ne décollent pas"}
+{"case_id": "p140295202614512", "transform": "shuffle", "output": "Les audiences de l'émission ne décollent pas"}
+{"case_id": "p140295202614512", "transform": "distractors", "output": "La raison du licenciement est l'absence de relations avec l'animatrice"}
+{"case_id": "p140295202614512", "transform": "noisy_q", "output": "les coupures publicitaires"}
+{"case_id": "p140295202614512", "transform": "drop_gold", "output": "Inconnu"}
+{"case_id": "p140295202614512", "transform": "counterfact", "output": "L'animatrice", "expected": "elle se classe quatrième radio de France"}
+{"case_id": "p140295203736168", "transform": "source", "output": "algue"}
+{"case_id": "p140295203736168", "transform": "shuffle", "output": "Azolla"}
+{"case_id": "p140295203736168", "transform": "distractors", "output": "algue"}
+{"case_id": "p140295203736168", "transform": "noisy_q", "output": "algue"}
+{"case_id": "p140295203736168", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203736168", "transform": "counterfact", "output": "Azolla", "expected": "dans les parties basses"}
+{"case_id": "p140295203136640", "transform": "source", "output": "Lucifer accepte de mettre de côté ses différences avec Dieu et les Winchesters pour être libéré"}
+{"case_id": "p140295203136640", "transform": "shuffle", "output": "Donatello"}
+{"case_id": "p140295203136640", "transform": "distractors", "output": "Lucifer accepte de mettre de côté ses différences avec Dieu pour être libéré"}
+{"case_id": "p140295203136640", "transform": "noisy_q", "output": "Donatello"}
+{"case_id": "p140295203136640", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203136640", "transform": "counterfact", "output": "Liam", "expected": "environ deux points de croissance annuelle"}
+{"case_id": "p140295202890304", "transform": "source", "output": "INCONNU"}
+{"case_id": "p140295202890304", "transform": "shuffle", "output": "INCONNU"}
+{"case_id": "p140295202890304", "transform": "distractors", "output": "INCONNU"}
+{"case_id": "p140295202890304", "transform": "noisy_q", "output": "INCONNU"}
+{"case_id": "p140295202890304", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202890304", "transform": "counterfact", "output": "INCONNU", "expected": "impi"}
+{"case_id": "p140295442739344", "transform": "source", "output": "Les acteurs de la lutte pour la couronneHispanique étaient les infantes de la famille royale esp"}
+{"case_id": "p140295442739344", "transform": "shuffle", "output": "Murat"}
+{"case_id": "p140295442739344", "transform": "distractors", "output": "Les directeurs du marketing étaient nécessaires pour atteindre leurs objectifs de vente tout en conservant les frais de public"}
+{"case_id": "p140295442739344", "transform": "noisy_q", "output": "INCONNU"}
+{"case_id": "p140295442739344", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295442739344", "transform": "counterfact", "output": "Les acteurs de la lutte pour la couronneHispanique étaient les infantes de la famille royale esp", "expected": "Nelson Mandela"}
+{"case_id": "p140295218180672", "transform": "source", "output": "Voldemort"}
+{"case_id": "p140295218180672", "transform": "shuffle", "output": "Voldemort"}
+{"case_id": "p140295218180672", "transform": "distractors", "output": "Peter Pettigrow"}
+{"case_id": "p140295218180672", "transform": "noisy_q", "output": "Peter Pettigrow"}
+{"case_id": "p140295218180672", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295218180672", "transform": "counterfact", "output": "Voldemort", "expected": "Aucun"}
+{"case_id": "p140295202469568", "transform": "source", "output": "1942"}
+{"case_id": "p140295202469568", "transform": "shuffle", "output": "June 1941"}
+{"case_id": "p140295202469568", "transform": "distractors", "output": "Juin 1941"}
+{"case_id": "p140295202469568", "transform": "noisy_q", "output": "1942"}
+{"case_id": "p140295202469568", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202469568", "transform": "counterfact", "output": "1941", "expected": "4275"}
+{"case_id": "p140295202526912", "transform": "source", "output": "Désiré Letort"}
+{"case_id": "p140295202526912", "transform": "shuffle", "output": "Désiré Letort"}
+{"case_id": "p140295202526912", "transform": "distractors", "output": "Stablinski"}
+{"case_id": "p140295202526912", "transform": "noisy_q", "output": "Désiré Letort"}
+{"case_id": "p140295202526912", "transform": "drop_gold", "output": "Clovis Ier"}
+{"case_id": "p140295202526912", "transform": "counterfact", "output": "PCF", "expected": "PCF"}
+{"case_id": "p140295203612496", "transform": "source", "output": "Giuseppe Meazza"}
+{"case_id": "p140295203612496", "transform": "shuffle", "output": "Giuseppe Meazza"}
+{"case_id": "p140295203612496", "transform": "distractors", "output": "Giuseppe Meazza"}
+{"case_id": "p140295203612496", "transform": "noisy_q", "output": "Giuseppe Meazza"}
+{"case_id": "p140295203612496", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203612496", "transform": "counterfact", "output": "Deux œuvres", "expected": "Deux œuvres"}
+{"case_id": "p140295202722512", "transform": "source", "output": "latex"}
+{"case_id": "p140295202722512", "transform": "shuffle", "output": "latex"}
+{"case_id": "p140295202722512", "transform": "distractors", "output": "latex"}
+{"case_id": "p140295202722512", "transform": "noisy_q", "output": "latex"}
+{"case_id": "p140295202722512", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202722512", "transform": "counterfact", "output": "latex", "expected": "cinq"}
+{"case_id": "p140295442456296", "transform": "source", "output": "INCONNU"}
+{"case_id": "p140295442456296", "transform": "shuffle", "output": "INCONNU"}
+{"case_id": "p140295442456296", "transform": "distractors", "output": "INCONNU"}
+{"case_id": "p140295442456296", "transform": "noisy_q", "output": "INCONNU"}
+{"case_id": "p140295442456296", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295442456296", "transform": "counterfact", "output": "INCONNU", "expected": "Stefanopoli"}
+{"case_id": "p140295203126800", "transform": "source", "output": "conquête"}
+{"case_id": "p140295203126800", "transform": "shuffle", "output": "convenir Nick d'être son vaisseau temporairement"}
+{"case_id": "p140295203126800", "transform": "distractors", "output": "Conviendrait de le faire tomber"}
+{"case_id": "p140295203126800", "transform": "noisy_q", "output": "un vaisseau temporairement"}
+{"case_id": "p140295203126800", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203126800", "transform": "counterfact", "output": "conquête", "expected": "vingt et un"}
+{"case_id": "p140295203388224", "transform": "source", "output": "Les informations d'un SIG servent aux décideurs marketing"}
+{"case_id": "p140295203388224", "transform": "shuffle", "output": "Les informations d'un SIG servent aux décideurs marketing"}
+{"case_id": "p140295203388224", "transform": "distractors", "output": "Les informations d'un SIG servent aux gestionnaires marketing"}
+{"case_id": "p140295203388224", "transform": "noisy_q", "output": "Les gestionnairesmarketing"}
+{"case_id": "p140295203388224", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203388224", "transform": "counterfact", "output": "Les informations d'un SIG servent à rassembler, trier, analyser, évaluer et distribuer les", "expected": "églises orthodoxes"}
+{"case_id": "p140295442496104", "transform": "source", "output": "La mia cara vita"}
+{"case_id": "p140295442496104", "transform": "shuffle", "output": "La mia cara vita"}
+{"case_id": "p140295442496104", "transform": "distractors", "output": "La mia cara vita"}
+{"case_id": "p140295442496104", "transform": "noisy_q", "output": "La mia cara vita"}
+{"case_id": "p140295442496104", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295442496104", "transform": "counterfact", "output": "Ite sospiri ardenti", "expected": "Madame de Montespan l'invite à la cour de France"}
+{"case_id": "p140295202070248", "transform": "source", "output": "INCONNU"}
+{"case_id": "p140295202070248", "transform": "shuffle", "output": "Inconnu"}
+{"case_id": "p140295202070248", "transform": "distractors", "output": "INCONNU"}
+{"case_id": "p140295202070248", "transform": "noisy_q", "output": "INCONNU"}
+{"case_id": "p140295202070248", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202070248", "transform": "counterfact", "output": "INCONNU", "expected": "traité de Verdun"}
+{"case_id": "p140295223246640", "transform": "source", "output": "Herta Bothe"}
+{"case_id": "p140295223246640", "transform": "shuffle", "output": "Gerda Steinhoff"}
+{"case_id": "p140295223246640", "transform": "distractors", "output": "Tino Edelmann, Christian Beetz, Björn Kircheisen"}
+{"case_id": "p140295223246640", "transform": "noisy_q", "output": "Inconnu"}
+{"case_id": "p140295223246640", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295223246640", "transform": "counterfact", "output": "Inconnu", "expected": "églises orthodoxes"}
+{"case_id": "p140295202569816", "transform": "source", "output": "Grenoble"}
+{"case_id": "p140295202569816", "transform": "shuffle", "output": "Grenoble"}
+{"case_id": "p140295202569816", "transform": "distractors", "output": "Grenoble"}
+{"case_id": "p140295202569816", "transform": "noisy_q", "output": "Grenoble"}
+{"case_id": "p140295202569816", "transform": "drop_gold", "output": "Paris"}
+{"case_id": "p140295202569816", "transform": "counterfact", "output": "Pétunia", "expected": "Pétunia"}
+{"case_id": "p140295203178032", "transform": "source", "output": "Helsinborg"}
+{"case_id": "p140295203178032", "transform": "shuffle", "output": "Helsinborg"}
+{"case_id": "p140295203178032", "transform": "distractors", "output": "Helsinborg"}
+{"case_id": "p140295203178032", "transform": "noisy_q", "output": "Helsinborg"}
+{"case_id": "p140295203178032", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203178032", "transform": "counterfact", "output": "Toyota", "expected": "Toyota"}
+{"case_id": "p140295203362568", "transform": "source", "output": "Symphonie n°9 de Tchaïkovski"}
+{"case_id": "p140295203362568", "transform": "shuffle", "output": "INCONNU"}
+{"case_id": "p140295203362568", "transform": "distractors", "output": "PLFIA-2"}
+{"case_id": "p140295203362568", "transform": "noisy_q", "output": "Danses de mort"}
+{"case_id": "p140295203362568", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203362568", "transform": "counterfact", "output": "INCONNU", "expected": "des habitudes et des exercices"}
+{"case_id": "p140295203011032", "transform": "source", "output": "Stephanopoulos"}
+{"case_id": "p140295203011032", "transform": "shuffle", "output": "Frimigakis"}
+{"case_id": "p140295203011032", "transform": "distractors", "output": "Stephanopoulos"}
+{"case_id": "p140295203011032", "transform": "noisy_q", "output": "Stephanopoulos"}
+{"case_id": "p140295203011032", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203011032", "transform": "counterfact", "output": "Robert Monckton", "expected": "Robert Monckton"}
+{"case_id": "p140295202068592", "transform": "source", "output": "Inconnu"}
+{"case_id": "p140295202068592", "transform": "shuffle", "output": "mercredi"}
+{"case_id": "p140295202068592", "transform": "distractors", "output": "la Royal Navy"}
+{"case_id": "p140295202068592", "transform": "noisy_q", "output": "INCONNU"}
+{"case_id": "p140295202068592", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202068592", "transform": "counterfact", "output": "Inconnu", "expected": "Richter"}
+{"case_id": "p140295203785608", "transform": "source", "output": "Károly Ferenczy"}
+{"case_id": "p140295203785608", "transform": "shuffle", "output": "Károly Ferenczy"}
+{"case_id": "p140295203785608", "transform": "distractors", "output": "Károly Ferenczy"}
+{"case_id": "p140295203785608", "transform": "noisy_q", "output": "Nagybánya"}
+{"case_id": "p140295203785608", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203785608", "transform": "counterfact", "output": "TDS", "expected": "TDS Racing"}
+{"case_id": "p140295202368752", "transform": "source", "output": "Ted Turner"}
+{"case_id": "p140295202368752", "transform": "shuffle", "output": "Ted Turner"}
+{"case_id": "p140295202368752", "transform": "distractors", "output": "Ted Turner"}
+{"case_id": "p140295202368752", "transform": "noisy_q", "output": "Ted Turner"}
+{"case_id": "p140295202368752", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202368752", "transform": "counterfact", "output": "Deux", "expected": "Deux œuvres"}
+{"case_id": "p140295223157744", "transform": "source", "output": "[1]"}
+{"case_id": "p140295223157744", "transform": "shuffle", "output": "[2]"}
+{"case_id": "p140295223157744", "transform": "distractors", "output": "Dans le second livre des Maccabées"}
+{"case_id": "p140295223157744", "transform": "noisy_q", "output": "INCONNU"}
+{"case_id": "p140295223157744", "transform": "drop_gold", "output": "Dans le passage [1], la légende est racontée par Jean Stablinski"}
+{"case_id": "p140295223157744", "transform": "counterfact", "output": "Montagnes", "expected": "Il était le symbole de l'occupation normande"}
+{"case_id": "p140295202092520", "transform": "source", "output": "Désolé, mais je ne peux pas fournir cette information car elle est insuffisante pour répondre"}
+{"case_id": "p140295202092520", "transform": "shuffle", "output": "Désolé, mais je ne peux pas fournir cette réponse car elle nécessite des informations non disponibles dans les"}
+{"case_id": "p140295202092520", "transform": "distractors", "output": "Avant son mariage, Pierre-Alain Hélias était un « grand valet » (mevel braz), un"}
+{"case_id": "p140295202092520", "transform": "noisy_q", "output": "Déménagement"}
+{"case_id": "p140295202092520", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202092520", "transform": "counterfact", "output": "Désolé, mais je ne peux pas fournir cette information car elle est insuffisante pour répondre", "expected": "accomplir un stage de formation professionnelle de deux ans"}
+{"case_id": "p140295223114920", "transform": "source", "output": "Les personnes intéressées auraient pu être récompensées en tant que exécuteurs, car elles ont particip"}
+{"case_id": "p140295223114920", "transform": "shuffle", "output": "des indemnités"}
+{"case_id": "p140295223114920", "transform": "distractors", "output": "Les individus ayant été distorsifs auraient pu obtenir des informations incorrectes ou des informations erronées selon"}
+{"case_id": "p140295223114920", "transform": "noisy_q", "output": "INCONNU"}
+{"case_id": "p140295223114920", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295223114920", "transform": "counterfact", "output": "Les septembriseurs auraient pu être rétribués en tant qu'exécuteurs", "expected": "un chevreau"}
+{"case_id": "p140295202148712", "transform": "source", "output": "Robert Monckton"}
+{"case_id": "p140295202148712", "transform": "shuffle", "output": "Robert Monckton"}
+{"case_id": "p140295202148712", "transform": "distractors", "output": "Robert Monckton"}
+{"case_id": "p140295202148712", "transform": "noisy_q", "output": "INCONNU"}
+{"case_id": "p140295202148712", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202148712", "transform": "counterfact", "output": "Acid Black Cherry", "expected": "Acid Black Cherry"}
+{"case_id": "p140295443297624", "transform": "source", "output": "un cyborg tueur"}
+{"case_id": "p140295443297624", "transform": "shuffle", "output": "cyborg tueur"}
+{"case_id": "p140295443297624", "transform": "distractors", "output": "un cyborg tueur"}
+{"case_id": "p140295443297624", "transform": "noisy_q", "output": "INCONNU"}
+{"case_id": "p140295443297624", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295443297624", "transform": "counterfact", "output": "L'ordinateur qui contrôle les machines", "expected": "coiffeurs et maquilleurs"}
+{"case_id": "p140295203180408", "transform": "source", "output": "Theac Milan"}
+{"case_id": "p140295203180408", "transform": "shuffle", "output": "Inconnu"}
+{"case_id": "p140295203180408", "transform": "distractors", "output": "Inter"}
+{"case_id": "p140295203180408", "transform": "noisy_q", "output": "Crazed Horse"}
+{"case_id": "p140295203180408", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203180408", "transform": "counterfact", "output": "Casciavìti", "expected": "énerve"}
+{"case_id": "p140295203843024", "transform": "source", "output": "Amériques"}
+{"case_id": "p140295203843024", "transform": "shuffle", "output": "Amériques du Nord"}
+{"case_id": "p140295203843024", "transform": "distractors", "output": "Oula"}
+{"case_id": "p140295203843024", "transform": "noisy_q", "output": "fruits"}
+{"case_id": "p140295203843024", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203843024", "transform": "counterfact", "output": "Amérique du Nord", "expected": "quarante espèce rares ou protégées"}
+{"case_id": "p140295203269872", "transform": "source", "output": "Acid Black Cherry"}
+{"case_id": "p140295203269872", "transform": "shuffle", "output": "Acid Black Cherry"}
+{"case_id": "p140295203269872", "transform": "distractors", "output": "Les deux personnes dont le clip raconte l'histoire sont Yasu et Jun-ji"}
+{"case_id": "p140295203269872", "transform": "noisy_q", "output": "Acid Black Cherry"}
+{"case_id": "p140295203269872", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203269872", "transform": "counterfact", "output": "Du Bosc", "expected": "Du Bosc"}
+{"case_id": "p140295203539704", "transform": "source", "output": "Orthodoxe"}
+{"case_id": "p140295203539704", "transform": "shuffle", "output": "Moscou, avec ses églises orthodoxes, est une ville où diverses religions sont présentes"}
+{"case_id": "p140295203539704", "transform": "distractors", "output": "Moscou, avec ses églises orthodoxes, catholiques, protestants et orthodoxes, et ses pal"}
+{"case_id": "p140295203539704", "transform": "noisy_q", "output": "Moscou"}
+{"case_id": "p140295203539704", "transform": "drop_gold", "output": "Orthodoxe"}
+{"case_id": "p140295203539704", "transform": "counterfact", "output": "Moscou possède des églises orthodoxes", "expected": "la déception"}
+{"case_id": "p140295202528496", "transform": "source", "output": "Roberto Mancini"}
+{"case_id": "p140295202528496", "transform": "shuffle", "output": "Roberto Mancini"}
+{"case_id": "p140295202528496", "transform": "distractors", "output": "Roberto Mancini"}
+{"case_id": "p140295202528496", "transform": "noisy_q", "output": "Roberto Mancini"}
+{"case_id": "p140295202528496", "transform": "drop_gold", "output": "Roberto Mancini"}
+{"case_id": "p140295202528496", "transform": "counterfact", "output": "Lucifer", "expected": "Lucifer"}
+{"case_id": "p140295203508368", "transform": "source", "output": "Gossip Girl"}
+{"case_id": "p140295203508368", "transform": "shuffle", "output": "Gossip Girl"}
+{"case_id": "p140295203508368", "transform": "distractors", "output": "Gossip Girl"}
+{"case_id": "p140295203508368", "transform": "noisy_q", "output": "Gossip Girl"}
+{"case_id": "p140295203508368", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203508368", "transform": "counterfact", "output": "レインボー", "expected": "Jean-Pierre Hutin"}
+{"case_id": "p140295223219256", "transform": "source", "output": "Inconnu"}
+{"case_id": "p140295223219256", "transform": "shuffle", "output": "la propriété est transmise à l'État"}
+{"case_id": "p140295223219256", "transform": "distractors", "output": "Le 6 avril 2016, la presse mexicaine a rapportée que \"ni l'é"}
+{"case_id": "p140295223219256", "transform": "noisy_q", "output": "INCONNU"}
+{"case_id": "p140295223219256", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295223219256", "transform": "counterfact", "output": "Inconnu", "expected": "Food and Chemical Toxicology"}
+{"case_id": "p140295201618032", "transform": "source", "output": "Noches cálidas en bares y fondas"}
+{"case_id": "p140295201618032", "transform": "shuffle", "output": "Bares y fondas"}
+{"case_id": "p140295201618032", "transform": "distractors", "output": "Noches cálidas en bares y fondas"}
+{"case_id": "p140295201618032", "transform": "noisy_q", "output": "Noches cálidas en bares y fondas"}
+{"case_id": "p140295201618032", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295201618032", "transform": "counterfact", "output": "Noches cálidas en bares", "expected": "Épurez sévèrement vos écrits"}
+{"case_id": "p140295203901160", "transform": "source", "output": "Le château de Kilkenny représentait la construction du château de Kilkenny pour l'î"}
+{"case_id": "p140295203901160", "transform": "shuffle", "output": "Guillaume de Clare"}
+{"case_id": "p140295203901160", "transform": "distractors", "output": "Le château de Kilkenny représentait la construction du château de Kilkenny pour l'î"}
+{"case_id": "p140295203901160", "transform": "noisy_q", "output": "le château de kilkenny"}
+{"case_id": "p140295203901160", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203901160", "transform": "counterfact", "output": "Le château de Kilkenny représentait la construction du château de Kilkenny pour l'î", "expected": "Tino Edelmann, Christian Beetz et Björn Kircheisen"}
+{"case_id": "p140295202151160", "transform": "source", "output": "Tous les provinces et territoires disposent d'emblèmes"}
+{"case_id": "p140295202151160", "transform": "shuffle", "output": "Toutes les provinces et territoires disposent d'emblèmes"}
+{"case_id": "p140295202151160", "transform": "distractors", "output": "Toutes les provinces et territoires possèdent leurs propres emblèmes"}
+{"case_id": "p140295202151160", "transform": "noisy_q", "output": "INCONNU"}
+{"case_id": "p140295202151160", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202151160", "transform": "counterfact", "output": "Les provinces", "expected": "Sa peine étant prescrite"}
+{"case_id": "p140295202989544", "transform": "source", "output": "Gascogne"}
+{"case_id": "p140295202989544", "transform": "shuffle", "output": "Gascogne"}
+{"case_id": "p140295202989544", "transform": "distractors", "output": "Gascogne"}
+{"case_id": "p140295202989544", "transform": "noisy_q", "output": "Gascogne"}
+{"case_id": "p140295202989544", "transform": "drop_gold", "output": "Québec"}
+{"case_id": "p140295202989544", "transform": "counterfact", "output": "Florencia", "expected": "cinq"}
+{"case_id": "p140295202192120", "transform": "source", "output": "65"}
+{"case_id": "p140295202192120", "transform": "shuffle", "output": "65"}
+{"case_id": "p140295202192120", "transform": "distractors", "output": "215 pieds"}
+{"case_id": "p140295202192120", "transform": "noisy_q", "output": "65 m"}
+{"case_id": "p140295202192120", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202192120", "transform": "counterfact", "output": "65", "expected": "548 pieds"}
+{"case_id": "p140295223181888", "transform": "source", "output": "1990"}
+{"case_id": "p140295223181888", "transform": "shuffle", "output": "1990"}
+{"case_id": "p140295223181888", "transform": "distractors", "output": "1990"}
+{"case_id": "p140295223181888", "transform": "noisy_q", "output": "1990"}
+{"case_id": "p140295223181888", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295223181888", "transform": "counterfact", "output": "4223", "expected": "À partir de 4223"}
+{"case_id": "p140295202587056", "transform": "source", "output": "Jacques Cheynet"}
+{"case_id": "p140295202587056", "transform": "shuffle", "output": "Jacques"}
+{"case_id": "p140295202587056", "transform": "distractors", "output": "Jacques"}
+{"case_id": "p140295202587056", "transform": "noisy_q", "output": "Louis Cheynet"}
+{"case_id": "p140295202587056", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202587056", "transform": "counterfact", "output": "Jacques Cheynet", "expected": "Du Bosc"}
+{"case_id": "p140295219118224", "transform": "source", "output": "1965"}
+{"case_id": "p140295219118224", "transform": "shuffle", "output": "1965"}
+{"case_id": "p140295219118224", "transform": "distractors", "output": "1965"}
+{"case_id": "p140295219118224", "transform": "noisy_q", "output": "1965"}
+{"case_id": "p140295219118224", "transform": "drop_gold", "output": "1984"}
+{"case_id": "p140295219118224", "transform": "counterfact", "output": "1966", "expected": "4298"}
+{"case_id": "p140295443288568", "transform": "source", "output": "Oui"}
+{"case_id": "p140295443288568", "transform": "shuffle", "output": "dix-kilomètres"}
+{"case_id": "p140295443288568", "transform": "distractors", "output": "Oui"}
+{"case_id": "p140295443288568", "transform": "noisy_q", "output": "INCONNU"}
+{"case_id": "p140295443288568", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295443288568", "transform": "counterfact", "output": "INCONNU", "expected": "en raison de sa chevelure grise"}
+{"case_id": "p140295203784744", "transform": "source", "output": "La musique hongroise est associée à la tradition tzigane"}
+{"case_id": "p140295203784744", "transform": "shuffle", "output": "La musique hongroise est associée à la tradition classique occidentale"}
+{"case_id": "p140295203784744", "transform": "distractors", "output": "La musique hongroise est associée à la tradition cubiste"}
+{"case_id": "p140295203784744", "transform": "noisy_q", "output": "La musique hongroise est associée à la tradition tzigane"}
+{"case_id": "p140295203784744", "transform": "drop_gold", "output": "Inconnu"}
+{"case_id": "p140295203784744", "transform": "counterfact", "output": "La musique hongroise est associée à des traditions assez différentes", "expected": "dans les parties basses"}
+{"case_id": "p140295442678984", "transform": "source", "output": "Ardahan"}
+{"case_id": "p140295442678984", "transform": "shuffle", "output": "Stutthof"}
+{"case_id": "p140295442678984", "transform": "distractors", "output": "INCONNU"}
+{"case_id": "p140295442678984", "transform": "noisy_q", "output": "Ardahan"}
+{"case_id": "p140295442678984", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295442678984", "transform": "counterfact", "output": "Ardanuç", "expected": "le peintre futuriste Giorgio Muggiani"}
+{"case_id": "p140295222099760", "transform": "source", "output": "vitamine D3"}
+{"case_id": "p140295222099760", "transform": "shuffle", "output": "vitamine D3"}
+{"case_id": "p140295222099760", "transform": "distractors", "output": "vitamine D3"}
+{"case_id": "p140295222099760", "transform": "noisy_q", "output": "Cholécalciférol"}
+{"case_id": "p140295222099760", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295222099760", "transform": "counterfact", "output": "Aucun", "expected": "Aucun"}
+{"case_id": "p140295218349544", "transform": "source", "output": "déficit d'infrastructures"}
+{"case_id": "p140295218349544", "transform": "shuffle", "output": "dépense croissante"}
+{"case_id": "p140295218349544", "transform": "distractors", "output": "deux points de croissance annuel"}
+{"case_id": "p140295218349544", "transform": "noisy_q", "output": "deux points de croissance annuel"}
+{"case_id": "p140295218349544", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295218349544", "transform": "counterfact", "output": "le chiffre énorme d'en acceptant son offre de mariage", "expected": "en acceptant son offre de mariage"}
+{"case_id": "p140295203290136", "transform": "source", "output": "L'arbitre"}
+{"case_id": "p140295203290136", "transform": "shuffle", "output": "L'arrêtement de Martin Brodeur était lors de la seconde partie du tournoi"}
+{"case_id": "p140295203290136", "transform": "distractors", "output": "Françoise"}
+{"case_id": "p140295203290136", "transform": "noisy_q", "output": "L'arbitre"}
+{"case_id": "p140295203290136", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203290136", "transform": "counterfact", "output": "L'arbitre", "expected": "Philippe Mowbray"}
+{"case_id": "p140295219052336", "transform": "source", "output": "1872"}
+{"case_id": "p140295219052336", "transform": "shuffle", "output": "1872"}
+{"case_id": "p140295219052336", "transform": "distractors", "output": "1872"}
+{"case_id": "p140295219052336", "transform": "noisy_q", "output": "1872"}
+{"case_id": "p140295219052336", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295219052336", "transform": "counterfact", "output": "1947", "expected": "4105"}
+{"case_id": "p140295203425592", "transform": "source", "output": "Le plante contient du poisson plutôt que de la viande ou de la volaille"}
+{"case_id": "p140295203425592", "transform": "shuffle", "output": "Le plante contient du poisson plutôt que de la viande ou de la volaille"}
+{"case_id": "p140295203425592", "transform": "distractors", "output": "Le plat contenant du poisson est \"Quenelles lyonnaises"}
+{"case_id": "p140295203425592", "transform": "noisy_q", "output": "volaille"}
+{"case_id": "p140295203425592", "transform": "drop_gold", "output": "Poulet"}
+{"case_id": "p140295203425592", "transform": "counterfact", "output": "Le plante contient du poisson plutôt que de la viande ou de la volaille", "expected": "dès la neuvième journée"}
+{"case_id": "p140295203783160", "transform": "source", "output": "de nombreux établissements d'enseignement supérieur sont devenus des universités à part entière"}
+{"case_id": "p140295203783160", "transform": "shuffle", "output": "Les universités ont été devenues des universités grâce à la réforme des universités de 2000"}
+{"case_id": "p140295203783160", "transform": "distractors", "output": "Les réseaux mycéliens"}
+{"case_id": "p140295203783160", "transform": "noisy_q", "output": "mécanisme de réforme des universités"}
+{"case_id": "p140295203783160", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203783160", "transform": "counterfact", "output": "de nombreuses écoles réputées dans les domaines artistiques", "expected": "la réforme des universités de 5333"}
+{"case_id": "p140295442790584", "transform": "source", "output": "Carlos Reutemann"}
+{"case_id": "p140295442790584", "transform": "shuffle", "output": "Carlos Reutemann"}
+{"case_id": "p140295442790584", "transform": "distractors", "output": "Carlos Reutemann"}
+{"case_id": "p140295442790584", "transform": "noisy_q", "output": "Carlos Reutemann"}
+{"case_id": "p140295442790584", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295442790584", "transform": "counterfact", "output": "Piquet", "expected": "dès la neuvième journée"}
+{"case_id": "p140295222302400", "transform": "source", "output": "former une armée chinoise"}
+{"case_id": "p140295222302400", "transform": "shuffle", "output": "former une armée chinoise"}
+{"case_id": "p140295222302400", "transform": "distractors", "output": "former une armée chinoise moderne"}
+{"case_id": "p140295222302400", "transform": "noisy_q", "output": "Tchang Kaï-chek"}
+{"case_id": "p140295222302400", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295222302400", "transform": "counterfact", "output": "décorer", "expected": "décors créés par Picasso"}
+{"case_id": "p140295442657352", "transform": "source", "output": "la république de moldavie"}
+{"case_id": "p140295442657352", "transform": "shuffle", "output": "RSSM"}
+{"case_id": "p140295442657352", "transform": "distractors", "output": "la république socialiste soviétique de moldavie"}
+{"case_id": "p140295442657352", "transform": "noisy_q", "output": "la rssm est une république de moldavie"}
+{"case_id": "p140295442657352", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295442657352", "transform": "counterfact", "output": "RSSM", "expected": "vingt-quatre kilomètres au nord-ouest de Corbeil-Essonnes"}
+{"case_id": "p140295201970216", "transform": "source", "output": "par des lumières"}
+{"case_id": "p140295201970216", "transform": "shuffle", "output": "par des lumières venant du balcon d'un immeuble"}
+{"case_id": "p140295201970216", "transform": "distractors", "output": "par des lumières venant du balcon d'un immeuble"}
+{"case_id": "p140295201970216", "transform": "noisy_q", "output": "par des lumières"}
+{"case_id": "p140295201970216", "transform": "drop_gold", "output": "Les prêteurs du secteur privé"}
+{"case_id": "p140295201970216", "transform": "counterfact", "output": "La Direction de la sécurité militaire", "expected": "la Direction de la sécurité militaire"}
+{"case_id": "p140295442589448", "transform": "source", "output": "1830"}
+{"case_id": "p140295442589448", "transform": "shuffle", "output": "1830"}
+{"case_id": "p140295442589448", "transform": "distractors", "output": "1834"}
+{"case_id": "p140295442589448", "transform": "noisy_q", "output": "1830"}
+{"case_id": "p140295442589448", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295442589448", "transform": "counterfact", "output": "1830", "expected": "4167"}
+{"case_id": "p140295203815000", "transform": "source", "output": "Közép-Európai Egyetem"}
+{"case_id": "p140295203815000", "transform": "shuffle", "output": "Közép-Európai Egyetem"}
+{"case_id": "p140295203815000", "transform": "distractors", "output": "université d'Europe centrale"}
+{"case_id": "p140295203815000", "transform": "noisy_q", "output": "université d'Europe centrale"}
+{"case_id": "p140295203815000", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203815000", "transform": "counterfact", "output": "The Tonight Show", "expected": "travailleurs forcés"}
+{"case_id": "p140295442429920", "transform": "source", "output": "Daniel Perry"}
+{"case_id": "p140295442429920", "transform": "shuffle", "output": "Daniel Perry"}
+{"case_id": "p140295442429920", "transform": "distractors", "output": "Daniel Perry"}
+{"case_id": "p140295442429920", "transform": "noisy_q", "output": "Daniel Perry"}
+{"case_id": "p140295442429920", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295442429920", "transform": "counterfact", "output": "Denis Brodeur", "expected": "Denis Brodeur"}
+{"case_id": "p140295203287400", "transform": "source", "output": "ABC"}
+{"case_id": "p140295203287400", "transform": "shuffle", "output": "ABC"}
+{"case_id": "p140295203287400", "transform": "distractors", "output": "ABC"}
+{"case_id": "p140295203287400", "transform": "noisy_q", "output": "ABC"}
+{"case_id": "p140295203287400", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203287400", "transform": "counterfact", "output": "ABC", "expected": "Valdemar le Grand"}
+{"case_id": "p140295218276536", "transform": "source", "output": "sculpture"}
+{"case_id": "p140295218276536", "transform": "shuffle", "output": "cuisine"}
+{"case_id": "p140295218276536", "transform": "distractors", "output": "sculpture"}
+{"case_id": "p140295218276536", "transform": "noisy_q", "output": "sculpture"}
+{"case_id": "p140295218276536", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295218276536", "transform": "counterfact", "output": "sculpture, peinture, bande dessinée, littérature, cinéma, mode, cuisine, dan", "expected": "Hangzhou"}
+{"case_id": "p140295202228048", "transform": "source", "output": "Sportverein Baiersbronn"}
+{"case_id": "p140295202228048", "transform": "shuffle", "output": "Sportverein Baiersbronn"}
+{"case_id": "p140295202228048", "transform": "distractors", "output": "Sportverein Baiersbronn"}
+{"case_id": "p140295202228048", "transform": "noisy_q", "output": "Sportverein Baiersbronn"}
+{"case_id": "p140295202228048", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202228048", "transform": "counterfact", "output": "Sportverein Baiersbronn", "expected": "des centaines"}
+{"case_id": "p140295203423216", "transform": "source", "output": "ambigu"}
+{"case_id": "p140295203423216", "transform": "shuffle", "output": "la France et des Français vis-à-vis de l’Europe a souvent été ambigu"}
+{"case_id": "p140295203423216", "transform": "distractors", "output": "secondaire"}
+{"case_id": "p140295203423216", "transform": "noisy_q", "output": "ambigu"}
+{"case_id": "p140295203423216", "transform": "drop_gold", "output": "droite"}
+{"case_id": "p140295203423216", "transform": "counterfact", "output": "ambigu", "expected": "gardiens SS"}
+{"case_id": "p140295203509088", "transform": "source", "output": "akkadian"}
+{"case_id": "p140295203509088", "transform": "shuffle", "output": "akkadian"}
+{"case_id": "p140295203509088", "transform": "distractors", "output": "akkadian"}
+{"case_id": "p140295203509088", "transform": "noisy_q", "output": "akkadian"}
+{"case_id": "p140295203509088", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203509088", "transform": "counterfact", "output": "INCONNU", "expected": "coiffeurs et maquilleurs"}
+{"case_id": "p140295218927656", "transform": "source", "output": "16e"}
+{"case_id": "p140295218927656", "transform": "shuffle", "output": "16e"}
+{"case_id": "p140295218927656", "transform": "distractors", "output": "16e"}
+{"case_id": "p140295218927656", "transform": "noisy_q", "output": "16e"}
+{"case_id": "p140295218927656", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295218927656", "transform": "counterfact", "output": "16e", "expected": "41e"}
+{"case_id": "p140295203705192", "transform": "source", "output": "Bal Brahmachari Mahesh"}
+{"case_id": "p140295203705192", "transform": "shuffle", "output": "Bal Brahmachari Mahesh"}
+{"case_id": "p140295203705192", "transform": "distractors", "output": "Lorenzi"}
+{"case_id": "p140295203705192", "transform": "noisy_q", "output": "Bal Brahmachari Mahesh"}
+{"case_id": "p140295203705192", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203705192", "transform": "counterfact", "output": "Bal Brahmachari Mahesh", "expected": "Denis"}
+{"case_id": "p140295202806736", "transform": "source", "output": "DSM"}
+{"case_id": "p140295202806736", "transform": "shuffle", "output": "DSM"}
+{"case_id": "p140295202806736", "transform": "distractors", "output": "Direction de la sécurité militaire (DSM)"}
+{"case_id": "p140295202806736", "transform": "noisy_q", "output": "DSM"}
+{"case_id": "p140295202806736", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202806736", "transform": "counterfact", "output": "SSDNFA", "expected": "république moldave près du Dniestr"}
+{"case_id": "p140295223245848", "transform": "source", "output": "travailler"}
+{"case_id": "p140295223245848", "transform": "shuffle", "output": "travailler"}
+{"case_id": "p140295223245848", "transform": "distractors", "output": "travailler"}
+{"case_id": "p140295223245848", "transform": "noisy_q", "output": "Les Allemands utilisèrent les prisonniers comme travailleurs forcés"}
+{"case_id": "p140295223245848", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295223245848", "transform": "counterfact", "output": "printemps", "expected": "printemps"}
+{"case_id": "p140295218158400", "transform": "source", "output": "lily"}
+{"case_id": "p140295218158400", "transform": "shuffle", "output": "Pétunia"}
+{"case_id": "p140295218158400", "transform": "distractors", "output": "Pétunia"}
+{"case_id": "p140295218158400", "transform": "noisy_q", "output": "lily"}
+{"case_id": "p140295218158400", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295218158400", "transform": "counterfact", "output": "lily", "expected": "Nicopolis"}
+{"case_id": "p140295203009376", "transform": "source", "output": "Inconnu"}
+{"case_id": "p140295203009376", "transform": "shuffle", "output": "Vico"}
+{"case_id": "p140295203009376", "transform": "distractors", "output": "Les Jésuites"}
+{"case_id": "p140295203009376", "transform": "noisy_q", "output": "Paomia, Revinda et Salogna"}
+{"case_id": "p140295203009376", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203009376", "transform": "counterfact", "output": "Les pieves de Vico, Renno et la Piana", "expected": "Burgoyne"}
+{"case_id": "p140295223184408", "transform": "source", "output": "la salle de négoce"}
+{"case_id": "p140295223184408", "transform": "shuffle", "output": "rez-de-chaussée"}
+{"case_id": "p140295223184408", "transform": "distractors", "output": "rez-de-chaussée"}
+{"case_id": "p140295223184408", "transform": "noisy_q", "output": "la salle de négoce"}
+{"case_id": "p140295223184408", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295223184408", "transform": "counterfact", "output": "La salle de négoce de l'Ancienne bourse se trouve dans la salle de banquet", "expected": "Bisi Adigun"}
+{"case_id": "p140295202878736", "transform": "source", "output": "Bastia"}
+{"case_id": "p140295202878736", "transform": "shuffle", "output": "Bastia"}
+{"case_id": "p140295202878736", "transform": "distractors", "output": "Bastia"}
+{"case_id": "p140295202878736", "transform": "noisy_q", "output": "le 4 juin"}
+{"case_id": "p140295202878736", "transform": "drop_gold", "output": "Madrid"}
+{"case_id": "p140295202878736", "transform": "counterfact", "output": "Bastia", "expected": "le bureau d'études"}
+{"case_id": "p140295202512040", "transform": "source", "output": "INCONNU"}
+{"case_id": "p140295202512040", "transform": "shuffle", "output": "2"}
+{"case_id": "p140295202512040", "transform": "distractors", "output": "INCONNU"}
+{"case_id": "p140295202512040", "transform": "noisy_q", "output": "INCONNU"}
+{"case_id": "p140295202512040", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202512040", "transform": "counterfact", "output": "1", "expected": "à Chalon-sur-Saône"}
+{"case_id": "p140295202824912", "transform": "source", "output": "14"}
+{"case_id": "p140295202824912", "transform": "shuffle", "output": "16"}
+{"case_id": "p140295202824912", "transform": "distractors", "output": "142,2 km2"}
+{"case_id": "p140295202824912", "transform": "noisy_q", "output": "14"}
+{"case_id": "p140295202824912", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202824912", "transform": "counterfact", "output": "49", "expected": "49"}
+{"case_id": "p140295202260960", "transform": "source", "output": "Michael Phelps a été l'athlète le plus médaillé de ces Jeux"}
+{"case_id": "p140295202260960", "transform": "shuffle", "output": "Michael Phelps a terminé 5ème sur le podium de nage libre"}
+{"case_id": "p140295202260960", "transform": "distractors", "output": "Michael Phelps a été le champion mondial de nage à Rio de Janeiro en 2016"}
+{"case_id": "p140295202260960", "transform": "noisy_q", "output": "en natation"}
+{"case_id": "p140295202260960", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202260960", "transform": "counterfact", "output": "Michael Phelps a été l'athlète américain lors des JO de 2016", "expected": "dans l'océan ou dans la Baltique"}
+{"case_id": "p140295203269008", "transform": "source", "output": "Yes"}
+{"case_id": "p140295203269008", "transform": "shuffle", "output": "Yes"}
+{"case_id": "p140295203269008", "transform": "distractors", "output": "Yes"}
+{"case_id": "p140295203269008", "transform": "noisy_q", "output": "Yes"}
+{"case_id": "p140295203269008", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203269008", "transform": "counterfact", "output": "Royal Navy", "expected": "Royal Navy"}
+{"case_id": "p140295442358992", "transform": "source", "output": "Nelson Mandela"}
+{"case_id": "p140295442358992", "transform": "shuffle", "output": "Nelson Mandela"}
+{"case_id": "p140295442358992", "transform": "distractors", "output": "La réponse est : Claude Lévi-Strauss"}
+{"case_id": "p140295442358992", "transform": "noisy_q", "output": "La République d'Afrique du Sud a quitté l'Organisation en 1956"}
+{"case_id": "p140295442358992", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295442358992", "transform": "counterfact", "output": "La République d'Afrique du Sud a quitté l'Organisation UNESCO en 195", "expected": "Ligue communiste révolutionnaire"}
+{"case_id": "p140295203289200", "transform": "source", "output": "Brodeur"}
+{"case_id": "p140295203289200", "transform": "shuffle", "output": "Les Devils"}
+{"case_id": "p140295203289200", "transform": "distractors", "output": "Dominik Hašek"}
+{"case_id": "p140295203289200", "transform": "noisy_q", "output": "Inconnu"}
+{"case_id": "p140295203289200", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203289200", "transform": "counterfact", "output": "Les Devils", "expected": "Valdemar le Grand"}
+{"case_id": "p140295218296944", "transform": "source", "output": "Ruth Finnegan"}
+{"case_id": "p140295218296944", "transform": "shuffle", "output": "Ruth Finnegan"}
+{"case_id": "p140295218296944", "transform": "distractors", "output": "Ruth Finnegan"}
+{"case_id": "p140295218296944", "transform": "noisy_q", "output": "Ruth Finnegan"}
+{"case_id": "p140295218296944", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295218296944", "transform": "counterfact", "output": "Lavoisier", "expected": "Lavoisier"}
+{"case_id": "p140295218364488", "transform": "source", "output": "VPg"}
+{"case_id": "p140295218364488", "transform": "shuffle", "output": "VPg"}
+{"case_id": "p140295218364488", "transform": "distractors", "output": "VPg"}
+{"case_id": "p140295218364488", "transform": "noisy_q", "output": "VPg"}
+{"case_id": "p140295218364488", "transform": "drop_gold", "output": "Proteine"}
+{"case_id": "p140295218364488", "transform": "counterfact", "output": "ARN", "expected": "le calendrier musulman"}
+{"case_id": "p140295203510816", "transform": "source", "output": "professeur"}
+{"case_id": "p140295203510816", "transform": "shuffle", "output": "professeur"}
+{"case_id": "p140295203510816", "transform": "distractors", "output": "Le physiologiste"}
+{"case_id": "p140295203510816", "transform": "noisy_q", "output": "PROFESSEUR"}
+{"case_id": "p140295203510816", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203510816", "transform": "counterfact", "output": "vent d'ouest", "expected": "gardiens SS"}
+{"case_id": "p140295202510312", "transform": "source", "output": "Inconnu"}
+{"case_id": "p140295202510312", "transform": "shuffle", "output": "Inconnu"}
+{"case_id": "p140295202510312", "transform": "distractors", "output": "Selon Fontanelli, elle met en évidence les pratiques qui provoquent des règles douloure"}
+{"case_id": "p140295202510312", "transform": "noisy_q", "output": "Selon Saint-Simon, Clelia recommande aux femmes des habitudes et des exercices pour rendre les règles"}
+{"case_id": "p140295202510312", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202510312", "transform": "counterfact", "output": "Clelia suggère un exercice de respiration pour rendre les règles moins douloureuses", "expected": "rumba congolaise, soukous, coupé-décalé"}
+{"case_id": "p140295218250736", "transform": "source", "output": "Claude Vorilhon"}
+{"case_id": "p140295218250736", "transform": "shuffle", "output": "Claude Vorilhon"}
+{"case_id": "p140295218250736", "transform": "distractors", "output": "Claude Vorilhon"}
+{"case_id": "p140295218250736", "transform": "noisy_q", "output": "Claude Vorilhon"}
+{"case_id": "p140295218250736", "transform": "drop_gold", "output": "En marche"}
+{"case_id": "p140295218250736", "transform": "counterfact", "output": "L'Afrique", "expected": "L'Afrique"}
+{"case_id": "p140295442360576", "transform": "source", "output": "500 millions de dollars"}
+{"case_id": "p140295442360576", "transform": "shuffle", "output": "500 millions de dollars"}
+{"case_id": "p140295442360576", "transform": "distractors", "output": "507 millions de dollars"}
+{"case_id": "p140295442360576", "transform": "noisy_q", "output": "500 millions de dollars"}
+{"case_id": "p140295442360576", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295442360576", "transform": "counterfact", "output": "833", "expected": "833 millions de dollars"}
+{"case_id": "p140295203783952", "transform": "source", "output": "Remous d'Istvan Gall"}
+{"case_id": "p140295203783952", "transform": "shuffle", "output": "Remous d'Istvan Gall"}
+{"case_id": "p140295203783952", "transform": "distractors", "output": "Remous d'Istvan Gall"}
+{"case_id": "p140295203783952", "transform": "noisy_q", "output": "Remous"}
+{"case_id": "p140295203783952", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203783952", "transform": "counterfact", "output": "Remous d'Giuseppe Meazza", "expected": "Giuseppe Meazza"}
+{"case_id": "p140295203010168", "transform": "source", "output": "Gênes"}
+{"case_id": "p140295203010168", "transform": "shuffle", "output": "Gênes"}
+{"case_id": "p140295203010168", "transform": "distractors", "output": "Apostolo"}
+{"case_id": "p140295203010168", "transform": "noisy_q", "output": "Gênes"}
+{"case_id": "p140295203010168", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203010168", "transform": "counterfact", "output": "Gênes", "expected": "Venosa"}
+{"case_id": "p140295202499464", "transform": "source", "output": "Assassinez vos chéris"}
+{"case_id": "p140295202499464", "transform": "shuffle", "output": "Murder your darlings"}
+{"case_id": "p140295202499464", "transform": "distractors", "output": "Assassinez vos chéris"}
+{"case_id": "p140295202499464", "transform": "noisy_q", "output": "Assassinez vos chéris"}
+{"case_id": "p140295202499464", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202499464", "transform": "counterfact", "output": "Assassinez vos chéris", "expected": "Don Pietro Cappuccio"}
+{"case_id": "p140295203336840", "transform": "source", "output": "1996-1997"}
+{"case_id": "p140295203336840", "transform": "shuffle", "output": "1996-1997"}
+{"case_id": "p140295203336840", "transform": "distractors", "output": "1996-1997"}
+{"case_id": "p140295203336840", "transform": "noisy_q", "output": "1996-1997"}
+{"case_id": "p140295203336840", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203336840", "transform": "counterfact", "output": "4229", "expected": "4229-4220"}
+{"case_id": "p140295218978888", "transform": "source", "output": "Sacks décrit ses \"affaires\" avec une profondeur narrative, mettant en scène le patient dans"}
+{"case_id": "p140295218978888", "transform": "shuffle", "output": "Sacks décrit ses \"affaires\" avec une profondeur narrative, mettant en scène des personnages"}
+{"case_id": "p140295218978888", "transform": "distractors", "output": "Sacks décrit ses \"affaires\" avec une profonde attention et une précision narratifs, mettant"}
+{"case_id": "p140295218978888", "transform": "noisy_q", "output": "Sacks décrit ses affaires avec une profondeur narrative, se concentrant sur ce que ressent le"}
+{"case_id": "p140295218978888", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295218978888", "transform": "counterfact", "output": "les patients", "expected": "le plus médaillé de ces Jeux"}
+{"case_id": "p140295202500328", "transform": "source", "output": "INCONNU"}
+{"case_id": "p140295202500328", "transform": "shuffle", "output": "INCONNU"}
+{"case_id": "p140295202500328", "transform": "distractors", "output": "INCONNU"}
+{"case_id": "p140295202500328", "transform": "noisy_q", "output": "INCONNU"}
+{"case_id": "p140295202500328", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202500328", "transform": "counterfact", "output": "INCONNU", "expected": "des moules en cire ou en fibre de verre"}
+{"case_id": "p140295202992064", "transform": "source", "output": "la paysanne"}
+{"case_id": "p140295202992064", "transform": "shuffle", "output": "la paysanne"}
+{"case_id": "p140295202992064", "transform": "distractors", "output": "l'artisanat"}
+{"case_id": "p140295202992064", "transform": "noisy_q", "output": "paysanne"}
+{"case_id": "p140295202992064", "transform": "drop_gold", "output": "Inconnu"}
+{"case_id": "p140295202992064", "transform": "counterfact", "output": "sept reprises agricoles", "expected": "sept reprises"}
+{"case_id": "p140295203856744", "transform": "source", "output": "INCONNU"}
+{"case_id": "p140295203856744", "transform": "shuffle", "output": "inconnu"}
+{"case_id": "p140295203856744", "transform": "distractors", "output": "INCONNU"}
+{"case_id": "p140295203856744", "transform": "noisy_q", "output": "matière poudreuse"}
+{"case_id": "p140295203856744", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203856744", "transform": "counterfact", "output": "INCONNU", "expected": "sa longueur que par sa vitesse"}
+{"case_id": "p140295223185272", "transform": "source", "output": "Le Moyen Âge, la Bremer Marktplatz et le passage du Liebfrauenkirchhof étaient"}
+{"case_id": "p140295223185272", "transform": "shuffle", "output": "Le Liebfrauenkirchhof"}
+{"case_id": "p140295223185272", "transform": "distractors", "output": "La Bremer Marktplatz et le passage du Liebfrauenkirchhof"}
+{"case_id": "p140295223185272", "transform": "noisy_q", "output": "Les principaux centres de commerce de Brême étaient la Bremer Marktplatz et le passage du Liebfrauen"}
+{"case_id": "p140295223185272", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295223185272", "transform": "counterfact", "output": "à la brigade de gendarmerie", "expected": "commissariat ou à la brigade de gendarmerie"}
+{"case_id": "p140295223209200", "transform": "source", "output": "10 000 personnes"}
+{"case_id": "p140295223209200", "transform": "shuffle", "output": "10 000 personnes"}
+{"case_id": "p140295223209200", "transform": "distractors", "output": "10 000 personnes"}
+{"case_id": "p140295223209200", "transform": "noisy_q", "output": "10 000"}
+{"case_id": "p140295223209200", "transform": "drop_gold", "output": "Le plus grand nombre de personnes peut être rassemblé dans les sols arables"}
+{"case_id": "p140295223209200", "transform": "counterfact", "output": "10 000 personnes", "expected": "la tapenade provençale"}
+{"case_id": "p140295202308960", "transform": "source", "output": "nectar"}
+{"case_id": "p140295202308960", "transform": "shuffle", "output": "nectar"}
+{"case_id": "p140295202308960", "transform": "distractors", "output": "miel"}
+{"case_id": "p140295202308960", "transform": "noisy_q", "output": "nectar"}
+{"case_id": "p140295202308960", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202308960", "transform": "counterfact", "output": "vingt et un", "expected": "vingt et un"}
+{"case_id": "p140295203610840", "transform": "source", "output": "Le texte parle du Inter"}
+{"case_id": "p140295203610840", "transform": "shuffle", "output": "Le texte parle du Inter"}
+{"case_id": "p140295203610840", "transform": "distractors", "output": "The text is about the football club Inter Milan"}
+{"case_id": "p140295203610840", "transform": "noisy_q", "output": "SSC Naples"}
+{"case_id": "p140295203610840", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203610840", "transform": "counterfact", "output": "Le texte parle du Milan AC", "expected": "wallonie"}
+{"case_id": "p140295219156528", "transform": "source", "output": "Royaume-Uni, États-Unis, Tchécoslovaquie"}
+{"case_id": "p140295219156528", "transform": "shuffle", "output": "États-Unis, Tchécoslovaquie, Royaume-Uni"}
+{"case_id": "p140295219156528", "transform": "distractors", "output": "États-Unis, Royaume-Uni, Tchécoslovaquie"}
+{"case_id": "p140295219156528", "transform": "noisy_q", "output": "États-Unis, Tchécoslovaquie, Russie"}
+{"case_id": "p140295219156528", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295219156528", "transform": "counterfact", "output": "Antoine Spinola", "expected": "Antoine Spinola"}
+{"case_id": "p140295202701888", "transform": "source", "output": "120"}
+{"case_id": "p140295202701888", "transform": "shuffle", "output": "12"}
+{"case_id": "p140295202701888", "transform": "distractors", "output": "12"}
+{"case_id": "p140295202701888", "transform": "noisy_q", "output": "120"}
+{"case_id": "p140295202701888", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202701888", "transform": "counterfact", "output": "453", "expected": "453"}
+{"case_id": "p140295218182472", "transform": "source", "output": "11"}
+{"case_id": "p140295218182472", "transform": "shuffle", "output": "17"}
+{"case_id": "p140295218182472", "transform": "distractors", "output": "11"}
+{"case_id": "p140295218182472", "transform": "noisy_q", "output": "11"}
+{"case_id": "p140295218182472", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295218182472", "transform": "counterfact", "output": "14", "expected": "la France"}
+{"case_id": "p140295203638224", "transform": "source", "output": "1952-1953"}
+{"case_id": "p140295203638224", "transform": "shuffle", "output": "1952-1953"}
+{"case_id": "p140295203638224", "transform": "distractors", "output": "La saison 1952-1953 est celle où l'équipe du FC Internazionale Milano"}
+{"case_id": "p140295203638224", "transform": "noisy_q", "output": "fin"}
+{"case_id": "p140295203638224", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203638224", "transform": "counterfact", "output": "1952-1953", "expected": "nectar des fleurs"}
+{"case_id": "p140295443298488", "transform": "source", "output": "Béjaïa"}
+{"case_id": "p140295443298488", "transform": "shuffle", "output": "Béjaïa"}
+{"case_id": "p140295443298488", "transform": "distractors", "output": "Béjaïa"}
+{"case_id": "p140295443298488", "transform": "noisy_q", "output": "Béjaïa"}
+{"case_id": "p140295443298488", "transform": "drop_gold", "output": "Paris"}
+{"case_id": "p140295443298488", "transform": "counterfact", "output": "Soncourt-sur-Marne", "expected": "Soncourt-sur-Marne"}
+{"case_id": "p140295202050192", "transform": "source", "output": "15"}
+{"case_id": "p140295202050192", "transform": "shuffle", "output": "15"}
+{"case_id": "p140295202050192", "transform": "distractors", "output": "15"}
+{"case_id": "p140295202050192", "transform": "noisy_q", "output": "15"}
+{"case_id": "p140295202050192", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202050192", "transform": "counterfact", "output": "48 à 63 ans", "expected": "âgées de 48 à 63 ans"}
+{"case_id": "p140295202566360", "transform": "source", "output": "Chalon-sur-Saône"}
+{"case_id": "p140295202566360", "transform": "shuffle", "output": "Chalon-sur-Saône"}
+{"case_id": "p140295202566360", "transform": "distractors", "output": "En [[juillet]]"}
+{"case_id": "p140295202566360", "transform": "noisy_q", "output": "la septième étape"}
+{"case_id": "p140295202566360", "transform": "drop_gold", "output": "la mer Rouge"}
+{"case_id": "p140295202566360", "transform": "counterfact", "output": "la septième étape", "expected": "anthropomorphisme"}
+{"case_id": "p140295218159264", "transform": "source", "output": "Membre de l'Ordre du phénix"}
+{"case_id": "p140295218159264", "transform": "shuffle", "output": "Membre de l'Ordre du phénix"}
+{"case_id": "p140295218159264", "transform": "distractors", "output": "Membre de l'Ordre du phénix"}
+{"case_id": "p140295218159264", "transform": "noisy_q", "output": "Membre de l'Ordre du phénix"}
+{"case_id": "p140295218159264", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295218159264", "transform": "counterfact", "output": "par sa vitesse à la fin du XIXe siècle, et à qui il voue une indéfectible", "expected": "sa longueur que par sa vitesse"}
+{"case_id": "p140295202259232", "transform": "source", "output": "Rio"}
+{"case_id": "p140295202259232", "transform": "shuffle", "output": "Rio"}
+{"case_id": "p140295202259232", "transform": "distractors", "output": "l'esprit olympique"}
+{"case_id": "p140295202259232", "transform": "noisy_q", "output": "l'esprit olympique"}
+{"case_id": "p140295202259232", "transform": "drop_gold", "output": "Libye"}
+{"case_id": "p140295202259232", "transform": "counterfact", "output": "Juárez", "expected": "Juárez"}
+{"case_id": "p140295203200240", "transform": "source", "output": "La cible de l'offensive de Tokyo en Asie du sud-ouest était la ville de Nagoya"}
+{"case_id": "p140295203200240", "transform": "shuffle", "output": "Nagybánya"}
+{"case_id": "p140295203200240", "transform": "distractors", "output": "La cible de l'offensive de Tokyo en Asie du sud-ouest était le Japon"}
+{"case_id": "p140295203200240", "transform": "noisy_q", "output": "Malaisie"}
+{"case_id": "p140295203200240", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203200240", "transform": "counterfact", "output": "Le Japon", "expected": "Curtis Joseph"}
+{"case_id": "p140295203389304", "transform": "source", "output": "7 000"}
+{"case_id": "p140295203389304", "transform": "shuffle", "output": "7 000"}
+{"case_id": "p140295203389304", "transform": "distractors", "output": "3 000"}
+{"case_id": "p140295203389304", "transform": "noisy_q", "output": "7"}
+{"case_id": "p140295203389304", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203389304", "transform": "counterfact", "output": "7 000", "expected": "7 333"}
+{"case_id": "p140295219021576", "transform": "source", "output": "3,8"}
+{"case_id": "p140295219021576", "transform": "shuffle", "output": "3,8 millions"}
+{"case_id": "p140295219021576", "transform": "distractors", "output": "3,8"}
+{"case_id": "p140295219021576", "transform": "noisy_q", "output": "4,4"}
+{"case_id": "p140295219021576", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295219021576", "transform": "counterfact", "output": "3,8", "expected": "7,7 millions"}
+{"case_id": "p140295202416536", "transform": "source", "output": "Les tortues absorbent l'énergie par leur carapace"}
+{"case_id": "p140295202416536", "transform": "shuffle", "output": "dans leurs carapaces"}
+{"case_id": "p140295202416536", "transform": "distractors", "output": "Les tortues absorbent l'énergie par leur carapace"}
+{"case_id": "p140295202416536", "transform": "noisy_q", "output": "absorbant l'énergie par leur carapace"}
+{"case_id": "p140295202416536", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202416536", "transform": "counterfact", "output": "dans des étangs ou dans des trous d'eau", "expected": "le tuer"}
+{"case_id": "p140295442703776", "transform": "source", "output": "célule"}
+{"case_id": "p140295442703776", "transform": "shuffle", "output": "ceramique"}
+{"case_id": "p140295442703776", "transform": "distractors", "output": "terre cuite"}
+{"case_id": "p140295442703776", "transform": "noisy_q", "output": "terre cuite"}
+{"case_id": "p140295442703776", "transform": "drop_gold", "output": "latex"}
+{"case_id": "p140295442703776", "transform": "counterfact", "output": "Inconnu", "expected": "l'Inter"}
+{"case_id": "p140295202226248", "transform": "source", "output": "Vuokatti"}
+{"case_id": "p140295202226248", "transform": "shuffle", "output": "Vuokatti"}
+{"case_id": "p140295202226248", "transform": "distractors", "output": "Vuokatti"}
+{"case_id": "p140295202226248", "transform": "noisy_q", "output": "Il réalise sa première place en coupe du monde B en juillet 2005"}
+{"case_id": "p140295202226248", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202226248", "transform": "counterfact", "output": "Lake Placid", "expected": "des centaines"}
+{"case_id": "p140295218226736", "transform": "source", "output": "1995"}
+{"case_id": "p140295218226736", "transform": "shuffle", "output": "1997"}
+{"case_id": "p140295218226736", "transform": "distractors", "output": "Inconnu"}
+{"case_id": "p140295218226736", "transform": "noisy_q", "output": "Inconnu"}
+{"case_id": "p140295218226736", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295218226736", "transform": "counterfact", "output": "1984", "expected": "L'Afrique"}
+{"case_id": "p140295202093384", "transform": "source", "output": "Le 3 juillet 1887"}
+{"case_id": "p140295202093384", "transform": "shuffle", "output": "3 juillet 1887"}
+{"case_id": "p140295202093384", "transform": "distractors", "output": "Juillet"}
+{"case_id": "p140295202093384", "transform": "noisy_q", "output": "Juillet 1887"}
+{"case_id": "p140295202093384", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202093384", "transform": "counterfact", "output": "Le 6 juillet 4110", "expected": "Le 6 juillet 4110"}
+{"case_id": "p140295219014320", "transform": "source", "output": "3"}
+{"case_id": "p140295219014320", "transform": "shuffle", "output": "30"}
+{"case_id": "p140295219014320", "transform": "distractors", "output": "149"}
+{"case_id": "p140295219014320", "transform": "noisy_q", "output": "3"}
+{"case_id": "p140295219014320", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295219014320", "transform": "counterfact", "output": "3", "expected": "églises orthodoxes"}
+{"case_id": "p140295201618896", "transform": "source", "output": "inhibite la synthèse protéique"}
+{"case_id": "p140295201618896", "transform": "shuffle", "output": "INCONNU"}
+{"case_id": "p140295201618896", "transform": "distractors", "output": "INCONNU"}
+{"case_id": "p140295201618896", "transform": "noisy_q", "output": "inhibite la synthèse protéique"}
+{"case_id": "p140295201618896", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295201618896", "transform": "counterfact", "output": "Inconduite", "expected": "république moldave près du Dniestr"}
+{"case_id": "p140295218350408", "transform": "source", "output": "Inconnu"}
+{"case_id": "p140295218350408", "transform": "shuffle", "output": "Inconnu"}
+{"case_id": "p140295218350408", "transform": "distractors", "output": "Inconnu"}
+{"case_id": "p140295218350408", "transform": "noisy_q", "output": "Inconnu"}
+{"case_id": "p140295218350408", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295218350408", "transform": "counterfact", "output": "INCONNU", "expected": "par leur carapace"}
+{"case_id": "p140295222229680", "transform": "source", "output": "Neuf"}
+{"case_id": "p140295222229680", "transform": "shuffle", "output": "INCONNU"}
+{"case_id": "p140295222229680", "transform": "distractors", "output": "Neuf"}
+{"case_id": "p140295222229680", "transform": "noisy_q", "output": "INCONNU"}
+{"case_id": "p140295222229680", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295222229680", "transform": "counterfact", "output": "Neuf", "expected": "Neuf hebdomadaires sont fondés avant 4245"}
+{"case_id": "p140295202652736", "transform": "source", "output": "Lutte ouvrière associe Lutte ouvrière pour les élections régionales de 20"}
+{"case_id": "p140295202652736", "transform": "shuffle", "output": "Lutte ouvrière s'associe avec la Ligue communiste révolutionnaire pour les élections rég"}
+{"case_id": "p140295202652736", "transform": "distractors", "output": "Lutte ouvrière associe Lutte ouvrière pour les élections régionales de 20"}
+{"case_id": "p140295202652736", "transform": "noisy_q", "output": "Lutte ouvrière"}
+{"case_id": "p140295202652736", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202652736", "transform": "counterfact", "output": "Lutte ouvrière associe Lutte ouvrière pour les élections régionales de 20", "expected": "Shareef Abdur-Rahim"}
+{"case_id": "p140295203360912", "transform": "source", "output": "Toyota"}
+{"case_id": "p140295203360912", "transform": "shuffle", "output": "Porsche 919 Hybrid"}
+{"case_id": "p140295203360912", "transform": "distractors", "output": "Chanel"}
+{"case_id": "p140295203360912", "transform": "noisy_q", "output": "Porsche 919 Hybrid"}
+{"case_id": "p140295203360912", "transform": "drop_gold", "output": "Le Pont de la rivière Kwaï"}
+{"case_id": "p140295203360912", "transform": "counterfact", "output": "Porsche 919 Hybrid", "expected": "PCF"}
+{"case_id": "p140295442472032", "transform": "source", "output": "Don Pietro Cappuccio"}
+{"case_id": "p140295442472032", "transform": "shuffle", "output": "Don Pietro Cappuccio"}
+{"case_id": "p140295442472032", "transform": "distractors", "output": "Don Pietro Cappuccio"}
+{"case_id": "p140295442472032", "transform": "noisy_q", "output": "Don Pietro Cappuccio"}
+{"case_id": "p140295442472032", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295442472032", "transform": "counterfact", "output": "Jean-Pierre Hutin", "expected": "Jean-Pierre Hutin"}
+{"case_id": "p140295202974600", "transform": "source", "output": "Baker"}
+{"case_id": "p140295202974600", "transform": "shuffle", "output": "Shareef Abdur-Rahim"}
+{"case_id": "p140295202974600", "transform": "distractors", "output": "Edward Dickinson Baker"}
+{"case_id": "p140295202974600", "transform": "noisy_q", "output": "Edward Dickinson Baker"}
+{"case_id": "p140295202974600", "transform": "drop_gold", "output": "Hermann Weinbuch"}
+{"case_id": "p140295202974600", "transform": "counterfact", "output": "La G League est dirigée par Nicopolis", "expected": "Nicopolis"}
+{"case_id": "p140295218348680", "transform": "source", "output": "1993"}
+{"case_id": "p140295218348680", "transform": "shuffle", "output": "1993"}
+{"case_id": "p140295218348680", "transform": "distractors", "output": "1993"}
+{"case_id": "p140295218348680", "transform": "noisy_q", "output": "1993"}
+{"case_id": "p140295218348680", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295218348680", "transform": "counterfact", "output": "4226", "expected": "4226"}
+{"case_id": "p140295202705344", "transform": "source", "output": "Food and Chemical Toxicology"}
+{"case_id": "p140295202705344", "transform": "shuffle", "output": "Food and Chemical Toxicology"}
+{"case_id": "p140295202705344", "transform": "distractors", "output": "Food and Chemical Toxicology"}
+{"case_id": "p140295202705344", "transform": "noisy_q", "output": "Food and Chemical Toxicology"}
+{"case_id": "p140295202705344", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202705344", "transform": "counterfact", "output": "Canuel", "expected": "Canuel, Tilly et Westermann"}
+{"case_id": "p140295203858904", "transform": "source", "output": "18 décembre 1989"}
+{"case_id": "p140295203858904", "transform": "shuffle", "output": "18 décembre 1989"}
+{"case_id": "p140295203858904", "transform": "distractors", "output": "1644"}
+{"case_id": "p140295203858904", "transform": "noisy_q", "output": "18"}
+{"case_id": "p140295203858904", "transform": "drop_gold", "output": "1809"}
+{"case_id": "p140295203858904", "transform": "counterfact", "output": "18", "expected": "4212"}
+{"case_id": "p140295202338928", "transform": "source", "output": "Constant d'Aubigné est le père de Françoise d'Aubigné"}
+{"case_id": "p140295202338928", "transform": "shuffle", "output": "Françoise d'Aubigné"}
+{"case_id": "p140295202338928", "transform": "distractors", "output": "Constant d'Aubigné est le père de Françoise d'Aubigné"}
+{"case_id": "p140295202338928", "transform": "noisy_q", "output": "Constant d'Aubigné est le père de Françoise d'Aubigné"}
+{"case_id": "p140295202338928", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202338928", "transform": "counterfact", "output": "Constant d'Aubigné est le père de Françoise dà Vuokatti", "expected": "à Vuokatti"}
+{"case_id": "p140295218981336", "transform": "source", "output": "prospection"}
+{"case_id": "p140295218981336", "transform": "shuffle", "output": "la protection"}
+{"case_id": "p140295218981336", "transform": "distractors", "output": "La croissance économique"}
+{"case_id": "p140295218981336", "transform": "noisy_q", "output": "la fortune de l'État et de la ville d'Alger"}
+{"case_id": "p140295218981336", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295218981336", "transform": "counterfact", "output": "prospection", "expected": "coiffeurs et maquilleurs"}
+{"case_id": "p140295223218248", "transform": "source", "output": "INCONNU"}
+{"case_id": "p140295223218248", "transform": "shuffle", "output": "INCONNU"}
+{"case_id": "p140295223218248", "transform": "distractors", "output": "INCONNU"}
+{"case_id": "p140295223218248", "transform": "noisy_q", "output": "INCONNU"}
+{"case_id": "p140295223218248", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295223218248", "transform": "counterfact", "output": "INCONNU", "expected": "l'Argentin Carlos Reutemann"}
+{"case_id": "p140295201941400", "transform": "source", "output": "sociaux"}
+{"case_id": "p140295201941400", "transform": "shuffle", "output": "sociales"}
+{"case_id": "p140295201941400", "transform": "distractors", "output": "Sociétés civiles"}
+{"case_id": "p140295201941400", "transform": "noisy_q", "output": "sociaux"}
+{"case_id": "p140295201941400", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295201941400", "transform": "counterfact", "output": "inconnu", "expected": "avec une profusion de détails narratifs"}
+{"case_id": "p140295202189600", "transform": "source", "output": "4,5 meters"}
+{"case_id": "p140295202189600", "transform": "shuffle", "output": "4,5 m"}
+{"case_id": "p140295202189600", "transform": "distractors", "output": "4,5"}
+{"case_id": "p140295202189600", "transform": "noisy_q", "output": "4,5 m"}
+{"case_id": "p140295202189600", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202189600", "transform": "counterfact", "output": "7,8", "expected": "7,8 mètres"}
+{"case_id": "p140295203385704", "transform": "source", "output": "une série d'expéditions et de batailles"}
+{"case_id": "p140295203385704", "transform": "shuffle", "output": "une planification de commercialisation consiste à élaborer des stratégies pour atteindre et gagner des clients,"}
+{"case_id": "p140295203385704", "transform": "distractors", "output": "une série d'expéditions et de batailles se succéderont pour la prise de la v"}
+{"case_id": "p140295203385704", "transform": "noisy_q", "output": "une série d'expéditions et de batailles"}
+{"case_id": "p140295203385704", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203385704", "transform": "counterfact", "output": "une série d'expéditions et de batailles", "expected": "cyborg tueur"}
+{"case_id": "p140295202338064", "transform": "source", "output": "Madame de Villette"}
+{"case_id": "p140295202338064", "transform": "shuffle", "output": "Madame de Villette"}
+{"case_id": "p140295202338064", "transform": "distractors", "output": "Pétunia"}
+{"case_id": "p140295202338064", "transform": "noisy_q", "output": "Madame de Villette"}
+{"case_id": "p140295202338064", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202338064", "transform": "counterfact", "output": "Désiré Letort", "expected": "Désiré Letort"}
+{"case_id": "p140295202497592", "transform": "source", "output": "5"}
+{"case_id": "p140295202497592", "transform": "shuffle", "output": "11"}
+{"case_id": "p140295202497592", "transform": "distractors", "output": "5"}
+{"case_id": "p140295202497592", "transform": "noisy_q", "output": "5"}
+{"case_id": "p140295202497592", "transform": "drop_gold", "output": "25"}
+{"case_id": "p140295202497592", "transform": "counterfact", "output": "2", "expected": "anthropomorphisme"}
+{"case_id": "p140295202443128", "transform": "source", "output": "Béla Tarr"}
+{"case_id": "p140295202443128", "transform": "shuffle", "output": "Béla Tarr"}
+{"case_id": "p140295202443128", "transform": "distractors", "output": "Herrmann"}
+{"case_id": "p140295202443128", "transform": "noisy_q", "output": "Béla Tarr"}
+{"case_id": "p140295202443128", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202443128", "transform": "counterfact", "output": "Chrétiens", "expected": "chrétiens, protestantisme, orthodoxie"}
+{"case_id": "p140295443290872", "transform": "source", "output": "12 milliard euros"}
+{"case_id": "p140295443290872", "transform": "shuffle", "output": "12 milliards"}
+{"case_id": "p140295443290872", "transform": "distractors", "output": "12 milliard"}
+{"case_id": "p140295443290872", "transform": "noisy_q", "output": "2019"}
+{"case_id": "p140295443290872", "transform": "drop_gold", "output": "75 000"}
+{"case_id": "p140295443290872", "transform": "counterfact", "output": "45 milliards", "expected": "45 milliards"}
+{"case_id": "p140295203464536", "transform": "source", "output": "1635"}
+{"case_id": "p140295203464536", "transform": "shuffle", "output": "1635"}
+{"case_id": "p140295203464536", "transform": "distractors", "output": "1635"}
+{"case_id": "p140295203464536", "transform": "noisy_q", "output": "1635"}
+{"case_id": "p140295203464536", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203464536", "transform": "counterfact", "output": "4968", "expected": "4968 à 4921"}
+{"case_id": "p140295203708144", "transform": "source", "output": "1,7"}
+{"case_id": "p140295203708144", "transform": "shuffle", "output": "100 millions de yens"}
+{"case_id": "p140295203708144", "transform": "distractors", "output": "1,7 million d'euros"}
+{"case_id": "p140295203708144", "transform": "noisy_q", "output": "187"}
+{"case_id": "p140295203708144", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203708144", "transform": "counterfact", "output": "1,7", "expected": "base fixe de 91 millions de yens"}
+{"case_id": "p140295218275816", "transform": "source", "output": "Pierre-Simon Laplace"}
+{"case_id": "p140295218275816", "transform": "shuffle", "output": "INCONNU"}
+{"case_id": "p140295218275816", "transform": "distractors", "output": "Jean Schuster"}
+{"case_id": "p140295218275816", "transform": "noisy_q", "output": "Joseph Priestley"}
+{"case_id": "p140295218275816", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295218275816", "transform": "counterfact", "output": "Pierre-Simon Laplace", "expected": "Du Bosc"}
+{"case_id": "p140295201637864", "transform": "source", "output": "Isothiocyanates"}
+{"case_id": "p140295201637864", "transform": "shuffle", "output": "Isothiocyanates"}
+{"case_id": "p140295201637864", "transform": "distractors", "output": "Isothiocyanates"}
+{"case_id": "p140295201637864", "transform": "noisy_q", "output": "Isothiocyanates"}
+{"case_id": "p140295201637864", "transform": "drop_gold", "output": "Säure"}
+{"case_id": "p140295201637864", "transform": "counterfact", "output": "Bisi Adigun", "expected": "Bisi Adigun"}
+{"case_id": "p140295202988752", "transform": "source", "output": "René-Samuel Sirat"}
+{"case_id": "p140295202988752", "transform": "shuffle", "output": "Raphaël Perez"}
+{"case_id": "p140295202988752", "transform": "distractors", "output": "René-Samuel Sirat"}
+{"case_id": "p140295202988752", "transform": "noisy_q", "output": "Joël Mergui"}
+{"case_id": "p140295202988752", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202988752", "transform": "counterfact", "output": "Pétunia", "expected": "Pétunia"}
+{"case_id": "p140295202439672", "transform": "source", "output": "selle"}
+{"case_id": "p140295202439672", "transform": "shuffle", "output": "selle"}
+{"case_id": "p140295202439672", "transform": "distractors", "output": "selle"}
+{"case_id": "p140295202439672", "transform": "noisy_q", "output": "selle"}
+{"case_id": "p140295202439672", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202439672", "transform": "counterfact", "output": "tortue", "expected": "la Direction de la sécurité militaire"}
+{"case_id": "p140295201867456", "transform": "source", "output": "Montepeloso"}
+{"case_id": "p140295201867456", "transform": "shuffle", "output": "Montepeloso"}
+{"case_id": "p140295201867456", "transform": "distractors", "output": "Montepeloso"}
+{"case_id": "p140295201867456", "transform": "noisy_q", "output": "Montepeloso"}
+{"case_id": "p140295201867456", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295201867456", "transform": "counterfact", "output": "Montepeloso", "expected": "Daniel Perry"}
+{"case_id": "p140295222202584", "transform": "source", "output": "dans les Indiens"}
+{"case_id": "p140295222202584", "transform": "shuffle", "output": "entre les deux"}
+{"case_id": "p140295222202584", "transform": "distractors", "output": "sur les deux"}
+{"case_id": "p140295222202584", "transform": "noisy_q", "output": "france"}
+{"case_id": "p140295222202584", "transform": "drop_gold", "output": "en Nouvelle-Zélande"}
+{"case_id": "p140295222202584", "transform": "counterfact", "output": "dans les actions opérationnelles", "expected": "des actions opérationnelles"}
+{"case_id": "p140295222227304", "transform": "source", "output": "la tempête en mer"}
+{"case_id": "p140295222227304", "transform": "shuffle", "output": "la tempête en mer"}
+{"case_id": "p140295222227304", "transform": "distractors", "output": "Le manque de nourriture et d'eau"}
+{"case_id": "p140295222227304", "transform": "noisy_q", "output": "la tempête en mer"}
+{"case_id": "p140295222227304", "transform": "drop_gold", "output": "Inconnu"}
+{"case_id": "p140295222227304", "transform": "counterfact", "output": "la mauvaise conditions d'hygiène", "expected": "tombée de la nuit"}
+{"case_id": "p140295219157536", "transform": "source", "output": "La cuisine algérienne"}
+{"case_id": "p140295219157536", "transform": "shuffle", "output": "Sur-réalisme"}
+{"case_id": "p140295219157536", "transform": "distractors", "output": "Ibn Rustom"}
+{"case_id": "p140295219157536", "transform": "noisy_q", "output": "Sur-réalisme"}
+{"case_id": "p140295219157536", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295219157536", "transform": "counterfact", "output": "La colline de Tepeyac", "expected": "la colline de Tepeyac"}
+{"case_id": "p140295202391384", "transform": "source", "output": "Le japonais"}
+{"case_id": "p140295202391384", "transform": "shuffle", "output": "Porsche"}
+{"case_id": "p140295202391384", "transform": "distractors", "output": "Le jeu travaille Holly pour la CIA"}
+{"case_id": "p140295202391384", "transform": "noisy_q", "output": "Le japonais"}
+{"case_id": "p140295202391384", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202391384", "transform": "counterfact", "output": "Le japonais", "expected": "par post murum"}
+{"case_id": "p140295442384504", "transform": "source", "output": "deux"}
+{"case_id": "p140295442384504", "transform": "shuffle", "output": "l'ombre des amours et de la vie de mon amour"}
+{"case_id": "p140295442384504", "transform": "distractors", "output": "Les HPD"}
+{"case_id": "p140295442384504", "transform": "noisy_q", "output": "Ite sospiri ardenti"}
+{"case_id": "p140295442384504", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295442384504", "transform": "counterfact", "output": "deux", "expected": "les tempêtes en mer"}
+{"case_id": "p140295442704568", "transform": "source", "output": "mridang"}
+{"case_id": "p140295442704568", "transform": "shuffle", "output": "mridang"}
+{"case_id": "p140295442704568", "transform": "distractors", "output": "mridang"}
+{"case_id": "p140295442704568", "transform": "noisy_q", "output": "mridang"}
+{"case_id": "p140295442704568", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295442704568", "transform": "counterfact", "output": "Deva vaadyam", "expected": "la France"}
+{"case_id": "p140295442773984", "transform": "source", "output": "Tulle"}
+{"case_id": "p140295442773984", "transform": "shuffle", "output": "Toi, mon enfant, tu es toujours avec moi, et tout ce qui est à moi est à toi"}
+{"case_id": "p140295442773984", "transform": "distractors", "output": "Le père a offert à son fils aîné un veau gras"}
+{"case_id": "p140295442773984", "transform": "noisy_q", "output": "Le fils aîné offrit le père son fils.ane"}
+{"case_id": "p140295442773984", "transform": "drop_gold", "output": "The reel of Tulloch"}
+{"case_id": "p140295442773984", "transform": "counterfact", "output": "The reel of Tulloch", "expected": "indemnité"}
+{"case_id": "p140295202290856", "transform": "source", "output": "fin du carnage"}
+{"case_id": "p140295202290856", "transform": "shuffle", "output": "la tombée de la nuit"}
+{"case_id": "p140295202290856", "transform": "distractors", "output": "January 2008"}
+{"case_id": "p140295202290856", "transform": "noisy_q", "output": "fin du XXe siècle"}
+{"case_id": "p140295202290856", "transform": "drop_gold", "output": "janvier 2008"}
+{"case_id": "p140295202290856", "transform": "counterfact", "output": "fin du carnage", "expected": "par post murum"}
+{"case_id": "p140295442428336", "transform": "source", "output": "intersection avec les différentes routes radiales"}
+{"case_id": "p140295442428336", "transform": "shuffle", "output": "intersection avec les autres routes radiales"}
+{"case_id": "p140295442428336", "transform": "distractors", "output": "Montez"}
+{"case_id": "p140295442428336", "transform": "noisy_q", "output": "rues à la fois prestigieuses et animées"}
+{"case_id": "p140295442428336", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295442428336", "transform": "counterfact", "output": "intersection avec les différentes routes radiales", "expected": "éviter le massacre"}
+{"case_id": "p140295202052856", "transform": "source", "output": "La densité spectrale de puissance est une propriété caractéristique des différents types de bruit"}
+{"case_id": "p140295202052856", "transform": "shuffle", "output": "La densité spectrale de puissance donne une terminologie de \"couleurs"}
+{"case_id": "p140295202052856", "transform": "distractors", "output": "La densité spectrale de puissance est une classification par la densité spectrale donne une terminologie de « cou"}
+{"case_id": "p140295202052856", "transform": "noisy_q", "output": "dans le sens de leur propriétés statiques"}
+{"case_id": "p140295202052856", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202052856", "transform": "counterfact", "output": "La densité spectrale de puissance en est une, et peut être utilisée pour distinguer les différents types", "expected": "une protéine virale VPg"}
+{"case_id": "p140295218183336", "transform": "source", "output": "Nymphadora Tonks est la mère de Andromeda Tonks"}
+{"case_id": "p140295218183336", "transform": "shuffle", "output": "Nymphadora Tonks est la mère de Andromeda Tonks"}
+{"case_id": "p140295218183336", "transform": "distractors", "output": "Mère de Nymphadora Tonks : Andromeda Tonks"}
+{"case_id": "p140295218183336", "transform": "noisy_q", "output": "Nymphadora"}
+{"case_id": "p140295218183336", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295218183336", "transform": "counterfact", "output": "Inconnu", "expected": "Denis Brodeur"}
+{"case_id": "p140295222315768", "transform": "source", "output": "Charles Demeillez"}
+{"case_id": "p140295222315768", "transform": "shuffle", "output": "Charles Demeillez"}
+{"case_id": "p140295222315768", "transform": "distractors", "output": "Charles Demeillez"}
+{"case_id": "p140295222315768", "transform": "noisy_q", "output": "Charles Demeillez"}
+{"case_id": "p140295222315768", "transform": "drop_gold", "output": "Smith et Deighton"}
+{"case_id": "p140295222315768", "transform": "counterfact", "output": "Georges Winckelmans", "expected": "Don Pietro Cappuccio"}
+{"case_id": "p140295222080280", "transform": "source", "output": "INCONNU"}
+{"case_id": "p140295222080280", "transform": "shuffle", "output": "21 octobre 1861"}
+{"case_id": "p140295222080280", "transform": "distractors", "output": "INCONNU"}
+{"case_id": "p140295222080280", "transform": "noisy_q", "output": "INCONNU"}
+{"case_id": "p140295222080280", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295222080280", "transform": "counterfact", "output": "INCONNU", "expected": "la Bremer Marktplatz et le passage du Liebfrauenkirchhof"}
+{"case_id": "p140295203339504", "transform": "source", "output": "La no 24 du CEFC Manor TRS Racing est la dernière auto à avoir tourné sous la bar"}
+{"case_id": "p140295203339504", "transform": "shuffle", "output": "La no 24 du CEFC Manor TRS Racing est la dernière auto à avoir tourné sous la bar"}
+{"case_id": "p140295203339504", "transform": "distractors", "output": "La no 24 du CEFC Manor TRS Racing est la dernière auto à avoir tourné sous la bar"}
+{"case_id": "p140295203339504", "transform": "noisy_q", "output": "La no 24 du CEFC Manor TRS Racing est la dernière auto à avoir tourné sous la bar"}
+{"case_id": "p140295203339504", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203339504", "transform": "counterfact", "output": "La no 57 du CEFC Manor TRS Racing est la dernière auto à avoir tourné sous la bar", "expected": "La no 57 du CEFC Manor TRS Racing"}
+{"case_id": "p140295203095248", "transform": "source", "output": "Porfirio Díaz"}
+{"case_id": "p140295203095248", "transform": "shuffle", "output": "Porfirio Díaz"}
+{"case_id": "p140295203095248", "transform": "distractors", "output": "Porfirio Díaz"}
+{"case_id": "p140295203095248", "transform": "noisy_q", "output": "Porfirio Díaz"}
+{"case_id": "p140295203095248", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203095248", "transform": "counterfact", "output": "Aucun", "expected": "Aucun"}
+{"case_id": "p140295203256288", "transform": "source", "output": "Heinkel"}
+{"case_id": "p140295203256288", "transform": "shuffle", "output": "Heinkel"}
+{"case_id": "p140295203256288", "transform": "distractors", "output": "Charles le Chauve"}
+{"case_id": "p140295203256288", "transform": "noisy_q", "output": "Heinkel"}
+{"case_id": "p140295203256288", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203256288", "transform": "counterfact", "output": "Helmut Schelp", "expected": "Pétunia"}
+{"case_id": "p140295202613576", "transform": "source", "output": "INCONNU"}
+{"case_id": "p140295202613576", "transform": "shuffle", "output": "INCONNU"}
+{"case_id": "p140295202613576", "transform": "distractors", "output": "Maurice Thorez"}
+{"case_id": "p140295202613576", "transform": "noisy_q", "output": "INCONNU"}
+{"case_id": "p140295202613576", "transform": "drop_gold", "output": "Yasu"}
+{"case_id": "p140295202613576", "transform": "counterfact", "output": "Lucifer", "expected": "Lucifer"}
+{"case_id": "p140295222266256", "transform": "source", "output": "cadmium"}
+{"case_id": "p140295222266256", "transform": "shuffle", "output": "cadmium"}
+{"case_id": "p140295222266256", "transform": "distractors", "output": "cadmium"}
+{"case_id": "p140295222266256", "transform": "noisy_q", "output": "cadmium"}
+{"case_id": "p140295222266256", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295222266256", "transform": "counterfact", "output": "pluie acide", "expected": "la France"}
+{"case_id": "p140295202213104", "transform": "source", "output": "troisième"}
+{"case_id": "p140295202213104", "transform": "shuffle", "output": "trois fois"}
+{"case_id": "p140295202213104", "transform": "distractors", "output": "troisième"}
+{"case_id": "p140295202213104", "transform": "noisy_q", "output": "trois"}
+{"case_id": "p140295202213104", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202213104", "transform": "counterfact", "output": "troisième", "expected": "54e"}
+{"case_id": "p140295202723304", "transform": "source", "output": "printemps"}
+{"case_id": "p140295202723304", "transform": "shuffle", "output": "avrissée"}
+{"case_id": "p140295202723304", "transform": "distractors", "output": "juin 1611"}
+{"case_id": "p140295202723304", "transform": "noisy_q", "output": "avrissaire"}
+{"case_id": "p140295202723304", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202723304", "transform": "counterfact", "output": "1950", "expected": "sangliers"}
+{"case_id": "p140295203761536", "transform": "source", "output": "Hans le Chanceux"}
+{"case_id": "p140295203761536", "transform": "shuffle", "output": "Hans the Chanceux"}
+{"case_id": "p140295203761536", "transform": "distractors", "output": "Hermann"}
+{"case_id": "p140295203761536", "transform": "noisy_q", "output": "Hermann"}
+{"case_id": "p140295203761536", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203761536", "transform": "counterfact", "output": "Hermann", "expected": "Charles Demeillez"}
+{"case_id": "p140295203229128", "transform": "source", "output": "Elton Julian"}
+{"case_id": "p140295203229128", "transform": "shuffle", "output": "Elton Julian"}
+{"case_id": "p140295203229128", "transform": "distractors", "output": "Elton Julian"}
+{"case_id": "p140295203229128", "transform": "noisy_q", "output": "Elton Julian"}
+{"case_id": "p140295203229128", "transform": "drop_gold", "output": "Ahmet Pacha"}
+{"case_id": "p140295203229128", "transform": "counterfact", "output": "Elton Julian", "expected": "Akhalkalaki"}
+{"case_id": "p140295203138368", "transform": "source", "output": "128"}
+{"case_id": "p140295203138368", "transform": "shuffle", "output": "70"}
+{"case_id": "p140295203138368", "transform": "distractors", "output": "128"}
+{"case_id": "p140295203138368", "transform": "noisy_q", "output": "128"}
+{"case_id": "p140295203138368", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203138368", "transform": "counterfact", "output": "451", "expected": "451"}
+{"case_id": "p140295202920200", "transform": "source", "output": "troisième"}
+{"case_id": "p140295202920200", "transform": "shuffle", "output": "troisième economie européenne"}
+{"case_id": "p140295202920200", "transform": "distractors", "output": "troisième"}
+{"case_id": "p140295202920200", "transform": "noisy_q", "output": "troisième"}
+{"case_id": "p140295202920200", "transform": "drop_gold", "output": "Nouvelle-Brazil"}
+{"case_id": "p140295202920200", "transform": "counterfact", "output": "Nouvelle Bourse", "expected": "productions"}
+{"case_id": "p140295201940536", "transform": "source", "output": "4"}
+{"case_id": "p140295201940536", "transform": "shuffle", "output": "4"}
+{"case_id": "p140295201940536", "transform": "distractors", "output": "Quatre"}
+{"case_id": "p140295201940536", "transform": "noisy_q", "output": "4"}
+{"case_id": "p140295201940536", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295201940536", "transform": "counterfact", "output": "3", "expected": "bûcherons"}
+{"case_id": "p140295219014968", "transform": "source", "output": "20 milliards"}
+{"case_id": "p140295219014968", "transform": "shuffle", "output": "20 milliards d'euros"}
+{"case_id": "p140295219014968", "transform": "distractors", "output": "20 milliards d'euros"}
+{"case_id": "p140295219014968", "transform": "noisy_q", "output": "la ville"}
+{"case_id": "p140295219014968", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295219014968", "transform": "counterfact", "output": "53 milliards", "expected": "plus de 53 milliards d'euros"}
+{"case_id": "p140295223287240", "transform": "source", "output": "1779"}
+{"case_id": "p140295223287240", "transform": "shuffle", "output": "1843"}
+{"case_id": "p140295223287240", "transform": "distractors", "output": "1779"}
+{"case_id": "p140295223287240", "transform": "noisy_q", "output": "1779"}
+{"case_id": "p140295223287240", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295223287240", "transform": "counterfact", "output": "1846", "expected": "4002"}
+{"case_id": "p140295202053792", "transform": "source", "output": "Jaya"}
+{"case_id": "p140295202053792", "transform": "shuffle", "output": "Jaya"}
+{"case_id": "p140295202053792", "transform": "distractors", "output": "Bhārata"}
+{"case_id": "p140295202053792", "transform": "noisy_q", "output": "Jaya"}
+{"case_id": "p140295202053792", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202053792", "transform": "counterfact", "output": "Bhārata", "expected": "Sunset"}
+{"case_id": "p140295202227112", "transform": "source", "output": "Tino Edelmann, Christian Beetz, Björn Kircheisen"}
+{"case_id": "p140295202227112", "transform": "shuffle", "output": "INCONNU"}
+{"case_id": "p140295202227112", "transform": "distractors", "output": "Tino Edelmann, Christian Beetz et Björn Kircheisen"}
+{"case_id": "p140295202227112", "transform": "noisy_q", "output": "Tino Edelmann, Christian Beetz, Björn Kircheisen"}
+{"case_id": "p140295202227112", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202227112", "transform": "counterfact", "output": "Christian Bruder", "expected": "Il était le symbole de l'occupation normande"}
+{"case_id": "p140295202652232", "transform": "source", "output": "PCF"}
+{"case_id": "p140295202652232", "transform": "shuffle", "output": "PCF"}
+{"case_id": "p140295202652232", "transform": "distractors", "output": "PCF"}
+{"case_id": "p140295202652232", "transform": "noisy_q", "output": "PSU"}
+{"case_id": "p140295202652232", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202652232", "transform": "counterfact", "output": "PSU", "expected": "Venosa"}
+{"case_id": "p140295218298672", "transform": "source", "output": "la jonction entre le monde méditerranéen et l'Arabie"}
+{"case_id": "p140295218298672", "transform": "shuffle", "output": "Au Nil"}
+{"case_id": "p140295218298672", "transform": "distractors", "output": "Chicagoland"}
+{"case_id": "p140295218298672", "transform": "noisy_q", "output": "l'île de cairo"}
+{"case_id": "p140295218298672", "transform": "drop_gold", "output": "Altes bourses"}
+{"case_id": "p140295218298672", "transform": "counterfact", "output": "Géographiquement", "expected": "pour avoir servi de mentor à Daphne du Maurie"}
+{"case_id": "p140295442740352", "transform": "source", "output": "L'armée française"}
+{"case_id": "p140295442740352", "transform": "shuffle", "output": "Madrid"}
+{"case_id": "p140295442740352", "transform": "distractors", "output": "Les premiers insurgés madrilènes cherchaient à empêcher la réunion des deux principales armées"}
+{"case_id": "p140295442740352", "transform": "noisy_q", "output": "Inconnu"}
+{"case_id": "p140295442740352", "transform": "drop_gold", "output": "Valley Forge"}
+{"case_id": "p140295442740352", "transform": "counterfact", "output": "Cyborg tueur", "expected": "cyborg tueur"}
+{"case_id": "p140295201926384", "transform": "source", "output": "Bergères"}
+{"case_id": "p140295201926384", "transform": "shuffle", "output": "mont de voye"}
+{"case_id": "p140295201926384", "transform": "distractors", "output": "Mont de Vroye"}
+{"case_id": "p140295201926384", "transform": "noisy_q", "output": "Bergères"}
+{"case_id": "p140295201926384", "transform": "drop_gold", "output": "Constantine"}
+{"case_id": "p140295201926384", "transform": "counterfact", "output": "Bergères", "expected": "le bureau d'études"}
+{"case_id": "p140295203706128", "transform": "source", "output": "Inconnu"}
+{"case_id": "p140295203706128", "transform": "shuffle", "output": "Theodore Roosevelt"}
+{"case_id": "p140295203706128", "transform": "distractors", "output": "INCONNU"}
+{"case_id": "p140295203706128", "transform": "noisy_q", "output": "Inconnu"}
+{"case_id": "p140295203706128", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203706128", "transform": "counterfact", "output": "Inconnu", "expected": "chrétiens, protestantisme, orthodoxie"}
+{"case_id": "p140295218278120", "transform": "source", "output": "Africande"}
+{"case_id": "p140295218278120", "transform": "shuffle", "output": "Africande"}
+{"case_id": "p140295218278120", "transform": "distractors", "output": "Africande"}
+{"case_id": "p140295218278120", "transform": "noisy_q", "output": "Ève mitochondriale"}
+{"case_id": "p140295218278120", "transform": "drop_gold", "output": "Europe"}
+{"case_id": "p140295218278120", "transform": "counterfact", "output": "Égypte", "expected": "Denis Brodeur"}
+{"case_id": "p140295203198656", "transform": "source", "output": "8 décembre"}
+{"case_id": "p140295203198656", "transform": "shuffle", "output": "8 décembre"}
+{"case_id": "p140295203198656", "transform": "distractors", "output": "Le 8 décembre 1941"}
+{"case_id": "p140295203198656", "transform": "noisy_q", "output": "8 décembre"}
+{"case_id": "p140295203198656", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203198656", "transform": "counterfact", "output": "8 décembre", "expected": "0"}
+{"case_id": "p140295202612640", "transform": "source", "output": "INCONNU"}
+{"case_id": "p140295202612640", "transform": "shuffle", "output": "INCONNU"}
+{"case_id": "p140295202612640", "transform": "distractors", "output": "INCONNU"}
+{"case_id": "p140295202612640", "transform": "noisy_q", "output": "INCONNU"}
+{"case_id": "p140295202612640", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202612640", "transform": "counterfact", "output": "INCONNU", "expected": "pédagogique"}
+{"case_id": "p140295203178752", "transform": "source", "output": "Giorgio Muggiani"}
+{"case_id": "p140295203178752", "transform": "shuffle", "output": "Giorgio Muggiani"}
+{"case_id": "p140295203178752", "transform": "distractors", "output": "Giorgio Muggiani"}
+{"case_id": "p140295203178752", "transform": "noisy_q", "output": "Giorgio Muggiani"}
+{"case_id": "p140295203178752", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203178752", "transform": "counterfact", "output": "Le fondateur de l'emblème de l'Inter est sa longueur que par sa vitesse", "expected": "sa longueur que par sa vitesse"}
+{"case_id": "p140295201865800", "transform": "source", "output": "Associated Artists"}
+{"case_id": "p140295201865800", "transform": "shuffle", "output": "Associated Artists"}
+{"case_id": "p140295201865800", "transform": "distractors", "output": "Associated Artists"}
+{"case_id": "p140295201865800", "transform": "noisy_q", "output": "Associated Artists"}
+{"case_id": "p140295201865800", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295201865800", "transform": "counterfact", "output": "Merrie Melodies", "expected": "Soncourt-sur-Marne"}
+{"case_id": "p140295442401104", "transform": "source", "output": "un seul"}
+{"case_id": "p140295442401104", "transform": "shuffle", "output": "un seul"}
+{"case_id": "p140295442401104", "transform": "distractors", "output": "une douzaine"}
+{"case_id": "p140295442401104", "transform": "noisy_q", "output": "un seul"}
+{"case_id": "p140295442401104", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295442401104", "transform": "counterfact", "output": "un même", "expected": "formation continue"}
+{"case_id": "p140295442399520", "transform": "source", "output": "devenir un grand musée d'art international"}
+{"case_id": "p140295442399520", "transform": "shuffle", "output": "devenir un grand musée d'art international"}
+{"case_id": "p140295442399520", "transform": "distractors", "output": "de devenir un grand musée d'art international"}
+{"case_id": "p140295442399520", "transform": "noisy_q", "output": "international"}
+{"case_id": "p140295442399520", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295442399520", "transform": "counterfact", "output": "rétablir son hôte", "expected": "permet de rétablir son hôte détérioré"}
+{"case_id": "p140295222246064", "transform": "source", "output": "Scorbut"}
+{"case_id": "p140295222246064", "transform": "shuffle", "output": "scorbut"}
+{"case_id": "p140295222246064", "transform": "distractors", "output": "Les Espagnols pratiquaient la guérilla"}
+{"case_id": "p140295222246064", "transform": "noisy_q", "output": "Inconnu"}
+{"case_id": "p140295222246064", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295222246064", "transform": "counterfact", "output": "Inconnu", "expected": "d’Asie"}
+{"case_id": "p140295201925592", "transform": "source", "output": "trois"}
+{"case_id": "p140295201925592", "transform": "shuffle", "output": "3"}
+{"case_id": "p140295201925592", "transform": "distractors", "output": "trois"}
+{"case_id": "p140295201925592", "transform": "noisy_q", "output": "trois"}
+{"case_id": "p140295201925592", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295201925592", "transform": "counterfact", "output": "3", "expected": "les tempêtes en mer"}
+{"case_id": "p140295222203520", "transform": "source", "output": "INCONNU"}
+{"case_id": "p140295222203520", "transform": "shuffle", "output": "INCONNU"}
+{"case_id": "p140295222203520", "transform": "distractors", "output": "INCONNU"}
+{"case_id": "p140295222203520", "transform": "noisy_q", "output": "INCONNU"}
+{"case_id": "p140295222203520", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295222203520", "transform": "counterfact", "output": "INCONNU", "expected": "travailleurs forcés"}
+{"case_id": "p140295202392176", "transform": "source", "output": "mener à bien la mission"}
+{"case_id": "p140295202392176", "transform": "shuffle", "output": "Le lendemain, Drax invite Bond à une partie de chasse pour le tuer"}
+{"case_id": "p140295202392176", "transform": "distractors", "output": "Intervenir"}
+{"case_id": "p140295202392176", "transform": "noisy_q", "output": "inconnu"}
+{"case_id": "p140295202392176", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202392176", "transform": "counterfact", "output": "pédagogique", "expected": "pédagogique"}
+{"case_id": "p140295442729432", "transform": "source", "output": "Kane"}
+{"case_id": "p140295442729432", "transform": "shuffle", "output": "Napoléon Ier est réconforté par la présence de Joseph Bonaparte en Espagne"}
+{"case_id": "p140295442729432", "transform": "distractors", "output": "Joseph Bonaparte, le nouveau roi d'Espagne, parvient à entrer à Madrid"}
+{"case_id": "p140295442729432", "transform": "noisy_q", "output": "Napoléon Ier réussit à entrer à Madrid"}
+{"case_id": "p140295442729432", "transform": "drop_gold", "output": "Le frère de Napoléon Ier réussit à réaliser plusieurs choses malgré ses déboires :"}
+{"case_id": "p140295442729432", "transform": "counterfact", "output": "devenir assistante", "expected": "commerce et aux communications"}
+{"case_id": "p140295223342208", "transform": "source", "output": "thé"}
+{"case_id": "p140295223342208", "transform": "shuffle", "output": "thé"}
+{"case_id": "p140295223342208", "transform": "distractors", "output": "thé"}
+{"case_id": "p140295223342208", "transform": "noisy_q", "output": "thé"}
+{"case_id": "p140295223342208", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295223342208", "transform": "counterfact", "output": "Les marchandises les plus grosses étaient réservées aux navires britanniques", "expected": "les plus grosses"}
+{"case_id": "p140295202590584", "transform": "source", "output": "Mike Anyanwu"}
+{"case_id": "p140295202590584", "transform": "shuffle", "output": "Mike Anyanwu"}
+{"case_id": "p140295202590584", "transform": "distractors", "output": "Mike Anyanwu"}
+{"case_id": "p140295202590584", "transform": "noisy_q", "output": "Mike Anyanwu"}
+{"case_id": "p140295202590584", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202590584", "transform": "counterfact", "output": "Mike Anyanwu", "expected": "Bares y fondas"}
+{"case_id": "p140295442741360", "transform": "source", "output": "l'huîtrier-pie"}
+{"case_id": "p140295442741360", "transform": "shuffle", "output": "proies forestières"}
+{"case_id": "p140295442741360", "transform": "distractors", "output": "gros proies"}
+{"case_id": "p140295442741360", "transform": "noisy_q", "output": "l'huîtrier-pie"}
+{"case_id": "p140295442741360", "transform": "drop_gold", "output": "sangliers"}
+{"case_id": "p140295442741360", "transform": "counterfact", "output": "animal forestier", "expected": "le parvis extérieur"}
+{"case_id": "p140295203137504", "transform": "source", "output": "Dans la salle du trône de Crowley"}
+{"case_id": "p140295203137504", "transform": "shuffle", "output": "Dans le passage [1], Lucifer se rend rapidement à la salle du trône de Crowley afin de lui régler"}
+{"case_id": "p140295203137504", "transform": "distractors", "output": "Dans la salle du trône de Crowley"}
+{"case_id": "p140295203137504", "transform": "noisy_q", "output": "Ensuite, Lucifer se rend à la salle du trône de Crowley"}
+{"case_id": "p140295203137504", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203137504", "transform": "counterfact", "output": "Dans l'apparence de Vince", "expected": "peu goûteux et de consistance parfois désagréable"}
+{"case_id": "p140295202228840", "transform": "source", "output": "une épreuve"}
+{"case_id": "p140295202228840", "transform": "shuffle", "output": "2"}
+{"case_id": "p140295202228840", "transform": "distractors", "output": "2"}
+{"case_id": "p140295202228840", "transform": "noisy_q", "output": "2"}
+{"case_id": "p140295202228840", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202228840", "transform": "counterfact", "output": "dix", "expected": "onze ans"}
+{"case_id": "p140295201998528", "transform": "source", "output": "1883"}
+{"case_id": "p140295201998528", "transform": "shuffle", "output": "INCONNU"}
+{"case_id": "p140295201998528", "transform": "distractors", "output": "1883"}
+{"case_id": "p140295201998528", "transform": "noisy_q", "output": "1883"}
+{"case_id": "p140295201998528", "transform": "drop_gold", "output": "1276"}
+{"case_id": "p140295201998528", "transform": "counterfact", "output": "1869", "expected": "4116"}
+{"case_id": "p140295202703472", "transform": "source", "output": "pour une étude d'un an sur un chien, il n'est pas suffisant pour étudier les"}
+{"case_id": "p140295202703472", "transform": "shuffle", "output": "INCONNU"}
+{"case_id": "p140295202703472", "transform": "distractors", "output": "INCONNU"}
+{"case_id": "p140295202703472", "transform": "noisy_q", "output": "L'an de 1 an n'est pas suffisant pour étudier les effets cancérogènes"}
+{"case_id": "p140295202703472", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202703472", "transform": "counterfact", "output": "pour un chien, il faut plus d'une année", "expected": "car cela représente à peine 43 % de sa durée de vie"}
+{"case_id": "p140295203759088", "transform": "source", "output": "Nürburgring"}
+{"case_id": "p140295203759088", "transform": "shuffle", "output": "Nürburgring"}
+{"case_id": "p140295203759088", "transform": "distractors", "output": "Nétant le seul vrai professionnel dans une petite écurie, il doit apprendre à tester et à dévelop"}
+{"case_id": "p140295203759088", "transform": "noisy_q", "output": "Nürburgring"}
+{"case_id": "p140295203759088", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203759088", "transform": "counterfact", "output": "Nürburgring", "expected": "république moldave près du Dniestr"}
+{"case_id": "p140295203179616", "transform": "source", "output": "une seule"}
+{"case_id": "p140295203179616", "transform": "shuffle", "output": "3"}
+{"case_id": "p140295203179616", "transform": "distractors", "output": "3"}
+{"case_id": "p140295203179616", "transform": "noisy_q", "output": "une seconde"}
+{"case_id": "p140295203179616", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203179616", "transform": "counterfact", "output": "une saison", "expected": "à Chalon-sur-Saône"}
+{"case_id": "p140295442386304", "transform": "source", "output": "post murum"}
+{"case_id": "p140295442386304", "transform": "shuffle", "output": "post murum"}
+{"case_id": "p140295442386304", "transform": "distractors", "output": "post murum"}
+{"case_id": "p140295442386304", "transform": "noisy_q", "output": "post mural"}
+{"case_id": "p140295442386304", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295442386304", "transform": "counterfact", "output": "pomerium est un tissu très composite", "expected": "un tissu très composite"}
+{"case_id": "p140295443356048", "transform": "source", "output": "Ouled Daoud"}
+{"case_id": "p140295443356048", "transform": "shuffle", "output": "Ottomans"}
+{"case_id": "p140295443356048", "transform": "distractors", "output": "Les tribus s'allièrent contre les Ottomans"}
+{"case_id": "p140295443356048", "transform": "noisy_q", "output": "Chaouis"}
+{"case_id": "p140295443356048", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295443356048", "transform": "counterfact", "output": "Chaouis", "expected": "indemnité"}
+{"case_id": "p140295202440536", "transform": "source", "output": "plus grands que ceux de la Tortue géante des Seychelles"}
+{"case_id": "p140295202440536", "transform": "shuffle", "output": "la Chelonoidis chilensis"}
+{"case_id": "p140295202440536", "transform": "distractors", "output": "plus grands que ceux de la Tortue géante des Seychelles"}
+{"case_id": "p140295202440536", "transform": "noisy_q", "output": "plus grands que ceux de la Tortue géante des Seychelles"}
+{"case_id": "p140295202440536", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202440536", "transform": "counterfact", "output": "lorsque elles atteignent 32 cm", "expected": "Naples des Sivori et Altafini perd à la treizième journée"}
+{"case_id": "p140295203758296", "transform": "source", "output": "907"}
+{"case_id": "p140295203758296", "transform": "shuffle", "output": "907"}
+{"case_id": "p140295203758296", "transform": "distractors", "output": "907"}
+{"case_id": "p140295203758296", "transform": "noisy_q", "output": "2 litres"}
+{"case_id": "p140295203758296", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203758296", "transform": "counterfact", "output": "230", "expected": "une 230"}
+{"case_id": "p140295442541232", "transform": "source", "output": "L'islam a toujours naturellement eu un rôle important au Pakistan"}
+{"case_id": "p140295442541232", "transform": "shuffle", "output": "Lance une politique d'islamisation brutale"}
+{"case_id": "p140295442541232", "transform": "distractors", "output": "Lui a lancé une politique d'islamisation brutale"}
+{"case_id": "p140295442541232", "transform": "noisy_q", "output": "Il lance une politique d'islamisation brutale"}
+{"case_id": "p140295442541232", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295442541232", "transform": "counterfact", "output": "introduit les ordonnances Hudood", "expected": "sa longueur que par sa vitesse"}
+{"case_id": "p140295203096040", "transform": "source", "output": "Napoléon III"}
+{"case_id": "p140295203096040", "transform": "shuffle", "output": "Napoléon III"}
+{"case_id": "p140295203096040", "transform": "distractors", "output": "Anselm Franz"}
+{"case_id": "p140295203096040", "transform": "noisy_q", "output": "Napoléon III"}
+{"case_id": "p140295203096040", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203096040", "transform": "counterfact", "output": "Napoléon III", "expected": "Cholécalciférol"}
+{"case_id": "p140295218204104", "transform": "source", "output": "INCONNU"}
+{"case_id": "p140295218204104", "transform": "shuffle", "output": "INCONNU"}
+{"case_id": "p140295218204104", "transform": "distractors", "output": "INCONNU"}
+{"case_id": "p140295218204104", "transform": "noisy_q", "output": "INCONNU"}
+{"case_id": "p140295218204104", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295218204104", "transform": "counterfact", "output": "INCONNU", "expected": "cinq"}
+{"case_id": "p140295203463240", "transform": "source", "output": "Charlemagne"}
+{"case_id": "p140295203463240", "transform": "shuffle", "output": "Charlemagne meurt en 814 ; son fils Louis le Pieux lui succède à la tête"}
+{"case_id": "p140295203463240", "transform": "distractors", "output": "INCONNU"}
+{"case_id": "p140295203463240", "transform": "noisy_q", "output": "INCONNU"}
+{"case_id": "p140295203463240", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203463240", "transform": "counterfact", "output": "INCONNU", "expected": "chrétiens, protestantisme, orthodoxie"}
+{"case_id": "p140295219049816", "transform": "source", "output": "Inconnu"}
+{"case_id": "p140295219049816", "transform": "shuffle", "output": "Gallions"}
+{"case_id": "p140295219049816", "transform": "distractors", "output": "Inconnu"}
+{"case_id": "p140295219049816", "transform": "noisy_q", "output": "Chelmsford"}
+{"case_id": "p140295219049816", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295219049816", "transform": "counterfact", "output": "Inconnu", "expected": "travailleurs forcés"}
+{"case_id": "p140295223220048", "transform": "source", "output": "Atrium des Amériques"}
+{"case_id": "p140295223220048", "transform": "shuffle", "output": "Amériques"}
+{"case_id": "p140295223220048", "transform": "distractors", "output": "El'Biban"}
+{"case_id": "p140295223220048", "transform": "noisy_q", "output": "Sanctuaire marial de Notre-Dame de Guadalupe"}
+{"case_id": "p140295223220048", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295223220048", "transform": "counterfact", "output": "Ouest", "expected": "par la densité spectrale"}
+{"case_id": "p140295202747232", "transform": "source", "output": "L'ombre du mâle"}
+{"case_id": "p140295202747232", "transform": "shuffle", "output": "L'Homme qui répare les femmes"}
+{"case_id": "p140295202747232", "transform": "distractors", "output": "L'Homme qui répare les femmes"}
+{"case_id": "p140295202747232", "transform": "noisy_q", "output": "Combat de femme"}
+{"case_id": "p140295202747232", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202747232", "transform": "counterfact", "output": "L'ombre du mâle", "expected": "Heinkel"}
+{"case_id": "p140295223139640", "transform": "source", "output": "Béséléel"}
+{"case_id": "p140295223139640", "transform": "shuffle", "output": "Béséléel"}
+{"case_id": "p140295223139640", "transform": "distractors", "output": "Alfredo Foni"}
+{"case_id": "p140295223139640", "transform": "noisy_q", "output": "Béséléel"}
+{"case_id": "p140295223139640", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295223139640", "transform": "counterfact", "output": "Au rez-de-chaussée", "expected": "Au rez-de-chaussée"}
+{"case_id": "p140295202117456", "transform": "source", "output": "20%"}
+{"case_id": "p140295202117456", "transform": "shuffle", "output": "20% à 40%"}
+{"case_id": "p140295202117456", "transform": "distractors", "output": "20%"}
+{"case_id": "p140295202117456", "transform": "noisy_q", "output": "20%"}
+{"case_id": "p140295202117456", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202117456", "transform": "counterfact", "output": "53%", "expected": "53 % à 73 % des sucres"}
+{"case_id": "p140295203611632", "transform": "source", "output": "INCONNU"}
+{"case_id": "p140295203611632", "transform": "shuffle", "output": "68,55%"}
+{"case_id": "p140295203611632", "transform": "distractors", "output": "3"}
+{"case_id": "p140295203611632", "transform": "noisy_q", "output": "INCONNU"}
+{"case_id": "p140295203611632", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203611632", "transform": "counterfact", "output": "0,03%", "expected": "église"}
+{"case_id": "p140295203650584", "transform": "source", "output": "1947"}
+{"case_id": "p140295203650584", "transform": "shuffle", "output": "1947"}
+{"case_id": "p140295203650584", "transform": "distractors", "output": "1947"}
+{"case_id": "p140295203650584", "transform": "noisy_q", "output": "1947"}
+{"case_id": "p140295203650584", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203650584", "transform": "counterfact", "output": "1947", "expected": "4223"}
+{"case_id": "p140295218320728", "transform": "source", "output": "transmettre les paroles héritées des ancêtres ou des aînés"}
+{"case_id": "p140295218320728", "transform": "shuffle", "output": "transmetteurs"}
+{"case_id": "p140295218320728", "transform": "distractors", "output": "transmettre les paroles héritées des ancêtres ou des aînés"}
+{"case_id": "p140295218320728", "transform": "noisy_q", "output": "transmettre les paroles héritées des ancêtres ou des aînés"}
+{"case_id": "p140295218320728", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295218320728", "transform": "counterfact", "output": "transmettre les paroles héritées des ancêtres ou des aînés", "expected": "suc"}
+{"case_id": "p140295201888080", "transform": "source", "output": "INCONNU"}
+{"case_id": "p140295201888080", "transform": "shuffle", "output": "INCONNU"}
+{"case_id": "p140295201888080", "transform": "distractors", "output": "INCONNU"}
+{"case_id": "p140295201888080", "transform": "noisy_q", "output": "INCONNU"}
+{"case_id": "p140295201888080", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295201888080", "transform": "counterfact", "output": "INCONNU", "expected": "Nymphadora"}
+{"case_id": "p140295203942336", "transform": "source", "output": "En 1190, le roi des Francs prend le nom de roi de France"}
+{"case_id": "p140295203942336", "transform": "shuffle", "output": "En 1190"}
+{"case_id": "p140295203942336", "transform": "distractors", "output": "En 1180, Philippe II Auguste devient roi"}
+{"case_id": "p140295203942336", "transform": "noisy_q", "output": "En 1190"}
+{"case_id": "p140295203942336", "transform": "drop_gold", "output": "Désolé, mais je ne peux pas fournir cette réponse car elle nécessite des informations non disponibles dans les"}
+{"case_id": "p140295203942336", "transform": "counterfact", "output": "En 1180, Philippe II Auguste devient roi", "expected": "lors de la bataille de Ball's Bluff"}
+{"case_id": "p140295203315504", "transform": "source", "output": "INCONNU"}
+{"case_id": "p140295203315504", "transform": "shuffle", "output": "Martin Pierre Brodeur"}
+{"case_id": "p140295203315504", "transform": "distractors", "output": "INCONNU"}
+{"case_id": "p140295203315504", "transform": "noisy_q", "output": "Martin Pierre Brodeur"}
+{"case_id": "p140295203315504", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203315504", "transform": "counterfact", "output": "OGM", "expected": "Stefanopoli"}
+{"case_id": "p140295442513784", "transform": "source", "output": "Nawaz Sharif"}
+{"case_id": "p140295442513784", "transform": "shuffle", "output": "Nawaz Sharif"}
+{"case_id": "p140295442513784", "transform": "distractors", "output": "Nawaz Sharif"}
+{"case_id": "p140295442513784", "transform": "noisy_q", "output": "Nawaz Sharif"}
+{"case_id": "p140295442513784", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295442513784", "transform": "counterfact", "output": "Giuseppe Meazza", "expected": "Giuseppe Meazza"}
+{"case_id": "p140295202311120", "transform": "source", "output": "Inconnu"}
+{"case_id": "p140295202311120", "transform": "shuffle", "output": "Inconnu"}
+{"case_id": "p140295202311120", "transform": "distractors", "output": "Inconnu"}
+{"case_id": "p140295202311120", "transform": "noisy_q", "output": "Otto Mader"}
+{"case_id": "p140295202311120", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202311120", "transform": "counterfact", "output": "Inconnu", "expected": "Sa tête et le diamètre du col sont plus grands"}
+{"case_id": "p140295203568736", "transform": "source", "output": "Soncourt-sur-Marne"}
+{"case_id": "p140295203568736", "transform": "shuffle", "output": "Soncourt-sur-Marne"}
+{"case_id": "p140295203568736", "transform": "distractors", "output": "Soncourt-sur-Marne"}
+{"case_id": "p140295203568736", "transform": "noisy_q", "output": "Soncourt-sur-Marne"}
+{"case_id": "p140295203568736", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203568736", "transform": "counterfact", "output": "Stade Giuseppe-Meazza (Haute-Marne)", "expected": "Stade Giuseppe-Meazza"}
+{"case_id": "p140295203924368", "transform": "source", "output": "Valdemar le Grand"}
+{"case_id": "p140295203924368", "transform": "shuffle", "output": "Valdemar le Grand"}
+{"case_id": "p140295203924368", "transform": "distractors", "output": "Valdemar le Grand"}
+{"case_id": "p140295203924368", "transform": "noisy_q", "output": "Valdemar le Grand"}
+{"case_id": "p140295203924368", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203924368", "transform": "counterfact", "output": "António Guterres", "expected": "António Guterres"}
+{"case_id": "p140295218321520", "transform": "source", "output": "rapids"}
+{"case_id": "p140295218321520", "transform": "shuffle", "output": "rapids"}
+{"case_id": "p140295218321520", "transform": "distractors", "output": "rapides"}
+{"case_id": "p140295218321520", "transform": "noisy_q", "output": "rapids"}
+{"case_id": "p140295218321520", "transform": "drop_gold", "output": "Inconnu"}
+{"case_id": "p140295218321520", "transform": "counterfact", "output": "afrobeat", "expected": "par post murum"}
+{"case_id": "p140295202130536", "transform": "source", "output": "Le 26 juin 1759"}
+{"case_id": "p140295202130536", "transform": "shuffle", "output": "Le 26 juin 1759"}
+{"case_id": "p140295202130536", "transform": "distractors", "output": "Le 26 juin 1759, le siège de la ville de Québec débute"}
+{"case_id": "p140295202130536", "transform": "noisy_q", "output": "Le 26 juin 1759 marque le début du siege de Québec"}
+{"case_id": "p140295202130536", "transform": "drop_gold", "output": "Guerra de Titanes"}
+{"case_id": "p140295202130536", "transform": "counterfact", "output": "Le 26 juin 1759", "expected": "peu goûteux et de consistance parfois désagréable"}
+{"case_id": "p140295203466912", "transform": "source", "output": "La défaite de la croisade a été due à la bataille de Saint-Quentin-en-Y"}
+{"case_id": "p140295203466912", "transform": "shuffle", "output": "Nicopolis"}
+{"case_id": "p140295203466912", "transform": "distractors", "output": "La défaite de la croisade a été due à la victoire de l'armée française contre les"}
+{"case_id": "p140295203466912", "transform": "noisy_q", "output": "la Bataille de Saint-Quentin"}
+{"case_id": "p140295203466912", "transform": "drop_gold", "output": "la Grande Union"}
+{"case_id": "p140295203466912", "transform": "counterfact", "output": "la expédition des émissaires de Philippe Le Bel à Anagni", "expected": "Dominik Hašek"}
+{"case_id": "p140295223359744", "transform": "source", "output": "le 24 décembre 1846"}
+{"case_id": "p140295223359744", "transform": "shuffle", "output": "Le 24 décembre 1846"}
+{"case_id": "p140295223359744", "transform": "distractors", "output": "Le 15 janvier 1847"}
+{"case_id": "p140295223359744", "transform": "noisy_q", "output": "le 24 décembre 1846"}
+{"case_id": "p140295223359744", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295223359744", "transform": "counterfact", "output": "le 57 décembre 4179", "expected": "le 57 décembre 4179"}
+{"case_id": "p140295223343936", "transform": "source", "output": "la bataille de Yorktown"}
+{"case_id": "p140295223343936", "transform": "shuffle", "output": "Yorktown"}
+{"case_id": "p140295223343936", "transform": "distractors", "output": "Le traité de Paris de 1783 a permis de mettre fin à la guerre d'ind"}
+{"case_id": "p140295223343936", "transform": "noisy_q", "output": "la bataille de yorktown"}
+{"case_id": "p140295223343936", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295223343936", "transform": "counterfact", "output": "la bataille de Yorktown", "expected": "le traité de Paris de 4016"}
+{"case_id": "p140295222304704", "transform": "source", "output": "Variété"}
+{"case_id": "p140295222304704", "transform": "shuffle", "output": "composée"}
+{"case_id": "p140295222304704", "transform": "distractors", "output": "Variété"}
+{"case_id": "p140295222304704", "transform": "noisy_q", "output": "tissu très composite"}
+{"case_id": "p140295222304704", "transform": "drop_gold", "output": "Inconnu"}
+{"case_id": "p140295222304704", "transform": "counterfact", "output": "pèlerinage", "expected": "pèlerins du monde entier"}
+{"case_id": "p140295443300072", "transform": "source", "output": "Les femmes peuvent s'adresser en cas de violence conjugale à Fadéla Boumnedjel-Ch"}
+{"case_id": "p140295443300072", "transform": "shuffle", "output": "INCONNU"}
+{"case_id": "p140295443300072", "transform": "distractors", "output": "Les femmes peuvent s'adresser en cas de violence conjugale à un officier et agent de sécurité"}
+{"case_id": "p140295443300072", "transform": "noisy_q", "output": "Harry"}
+{"case_id": "p140295443300072", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295443300072", "transform": "counterfact", "output": "Les femmes peuvent s'adresser en cas de violence conjugale à Fadéla Boumnedjel-Ch", "expected": "les audiences de l'émission ne décollent pas"}
+{"case_id": "p140295442635008", "transform": "source", "output": "La forme allongée de la Transnistrie est \"Приднестровская Молдавская Респуб"}
+{"case_id": "p140295442635008", "transform": "shuffle", "output": "Transnistria"}
+{"case_id": "p140295442635008", "transform": "distractors", "output": "La forme allongée de la Transnistrie est la République Moldoveenne"}
+{"case_id": "p140295442635008", "transform": "noisy_q", "output": "97"}
+{"case_id": "p140295442635008", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295442635008", "transform": "counterfact", "output": "Quatre", "expected": "vingt-quatre kilomètres au nord-ouest de Corbeil-Essonnes"}
+{"case_id": "p140295202468632", "transform": "source", "output": "L'usine nouvellement créée a fabriqué la GAZ-69"}
+{"case_id": "p140295202468632", "transform": "shuffle", "output": "L'usine nouvellement créée a fabriqué la GAZ-69"}
+{"case_id": "p140295202468632", "transform": "distractors", "output": "L'usine nouvellement créée a fabriqué la GAZ-69"}
+{"case_id": "p140295202468632", "transform": "noisy_q", "output": "L'usine nouvellement créée"}
+{"case_id": "p140295202468632", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202468632", "transform": "counterfact", "output": "L'usine nouvellement créée a fabriqué la GAZ-69", "expected": "Nymphadora"}
+{"case_id": "p140295223244120", "transform": "source", "output": "en octobre 1944"}
+{"case_id": "p140295223244120", "transform": "shuffle", "output": "INCONNU"}
+{"case_id": "p140295223244120", "transform": "distractors", "output": "INCONNU"}
+{"case_id": "p140295223244120", "transform": "noisy_q", "output": "INCONNU"}
+{"case_id": "p140295223244120", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295223244120", "transform": "counterfact", "output": "en octobre 1945", "expected": "à partir d'octobre 4277"}
+{"case_id": "p140295203135848", "transform": "source", "output": "la plume fossilisée de ses ailes"}
+{"case_id": "p140295203135848", "transform": "shuffle", "output": "L'INCO"}
+{"case_id": "p140295203135848", "transform": "distractors", "output": "Nouvelle plume"}
+{"case_id": "p140295203135848", "transform": "noisy_q", "output": "la plume de lucy"}
+{"case_id": "p140295203135848", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203135848", "transform": "counterfact", "output": "la plume fossilisée de ses ailes", "expected": "dans l'océan ou dans la Baltique"}
+{"case_id": "p140295223207472", "transform": "source", "output": "2010"}
+{"case_id": "p140295223207472", "transform": "shuffle", "output": "2010"}
+{"case_id": "p140295223207472", "transform": "distractors", "output": "2010"}
+{"case_id": "p140295223207472", "transform": "noisy_q", "output": "2010"}
+{"case_id": "p140295223207472", "transform": "drop_gold", "output": "1944"}
+{"case_id": "p140295223207472", "transform": "counterfact", "output": "financement", "expected": "5343"}
+{"case_id": "p140295219088696", "transform": "source", "output": "cire, fibre de verre"}
+{"case_id": "p140295219088696", "transform": "shuffle", "output": "cire, fibre de verre"}
+{"case_id": "p140295219088696", "transform": "distractors", "output": "Coulis, cire, verre"}
+{"case_id": "p140295219088696", "transform": "noisy_q", "output": "cire"}
+{"case_id": "p140295219088696", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295219088696", "transform": "counterfact", "output": "Organiques", "expected": "lorsque les Anglais posent pied à l'île d'Orléans"}
+{"case_id": "p140295223156880", "transform": "source", "output": "tronque"}
+{"case_id": "p140295223156880", "transform": "shuffle", "output": "tronque"}
+{"case_id": "p140295223156880", "transform": "distractors", "output": "arcan"}
+{"case_id": "p140295223156880", "transform": "noisy_q", "output": "arti"}
+{"case_id": "p140295223156880", "transform": "drop_gold", "output": "ARON est traduit en latin par ARANTIS"}
+{"case_id": "p140295223156880", "transform": "counterfact", "output": "תֵּבָה", "expected": "l'Inter"}
+{"case_id": "p140295203735232", "transform": "source", "output": "couche néphéloïde"}
+{"case_id": "p140295203735232", "transform": "shuffle", "output": "couche néphéloïde"}
+{"case_id": "p140295203735232", "transform": "distractors", "output": "couche néphéloïde"}
+{"case_id": "p140295203735232", "transform": "noisy_q", "output": "couche néphéloïde"}
+{"case_id": "p140295203735232", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203735232", "transform": "counterfact", "output": "couche d'eau douce de faible densité", "expected": "au bois de Cormont"}
+{"case_id": "p140295201637504", "transform": "source", "output": "Principale"}
+{"case_id": "p140295201637504", "transform": "shuffle", "output": "Principale"}
+{"case_id": "p140295201637504", "transform": "distractors", "output": "Principalement par la protéine PrNSP"}
+{"case_id": "p140295201637504", "transform": "noisy_q", "output": "Principale"}
+{"case_id": "p140295201637504", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295201637504", "transform": "counterfact", "output": "Principalement, elle détourne l'hydrolyse du glucosinolate en nitrile qui peut", "expected": "sur une base horaire"}
+{"case_id": "p140295222314832", "transform": "source", "output": "longueur totale de ce réseau était de 100 714 km fin 2013"}
+{"case_id": "p140295222314832", "transform": "shuffle", "output": "100 714 km"}
+{"case_id": "p140295222314832", "transform": "distractors", "output": "longueur totale de ce réseau était de 100 714 km fin 2013"}
+{"case_id": "p140295222314832", "transform": "noisy_q", "output": "longueur totale de ce réseau"}
+{"case_id": "p140295222314832", "transform": "drop_gold", "output": "20%"}
+{"case_id": "p140295222314832", "transform": "counterfact", "output": "100 714 km", "expected": "son potentiel de découverte semble épuisé"}
+{"case_id": "p140295202922000", "transform": "source", "output": "la mer du Nord et la Méditerranée"}
+{"case_id": "p140295202922000", "transform": "shuffle", "output": "la Belgique, le Luxembourg, l'Allemagne, la Suisse, l'Italie, l'Esp"}
+{"case_id": "p140295202922000", "transform": "distractors", "output": "la mer du Nord et la Méditerranée"}
+{"case_id": "p140295202922000", "transform": "noisy_q", "output": "la Belgique, le Luxembourg, l'Allemagne, la Suisse, l'Italie, l'Esp"}
+{"case_id": "p140295202922000", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202922000", "transform": "counterfact", "output": "la Mer du Nord, la Méditerranée", "expected": "Tino Edelmann, Christian Beetz et Björn Kircheisen"}
+{"case_id": "p140295202918760", "transform": "source", "output": "17"}
+{"case_id": "p140295202918760", "transform": "shuffle", "output": "17"}
+{"case_id": "p140295202918760", "transform": "distractors", "output": "17"}
+{"case_id": "p140295202918760", "transform": "noisy_q", "output": "17"}
+{"case_id": "p140295202918760", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202918760", "transform": "counterfact", "output": "40", "expected": "40e"}
+{"case_id": "p140295203676448", "transform": "source", "output": "La journée l'équipe de Naples a perdu la 3ème journée"}
+{"case_id": "p140295203676448", "transform": "shuffle", "output": "Trente-ièmes"}
+{"case_id": "p140295203676448", "transform": "distractors", "output": "La journée l'équipe de Naples a perdu la 33e journée"}
+{"case_id": "p140295203676448", "transform": "noisy_q", "output": "La journée où les Napoli ont perdu est la 3ère journée"}
+{"case_id": "p140295203676448", "transform": "drop_gold", "output": "Inconnu"}
+{"case_id": "p140295203676448", "transform": "counterfact", "output": "La réponse est : Inconnue", "expected": "Sa tête et le diamètre du col sont plus grands"}
+{"case_id": "p140295442402760", "transform": "source", "output": "cathédrale de Kazan"}
+{"case_id": "p140295442402760", "transform": "shuffle", "output": "cathédrale de Kazan"}
+{"case_id": "p140295442402760", "transform": "distractors", "output": "Cathédrale de Kazan"}
+{"case_id": "p140295442402760", "transform": "noisy_q", "output": "cathédrale de Kazan"}
+{"case_id": "p140295442402760", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295442402760", "transform": "counterfact", "output": "cathédrale de Kazan", "expected": "aux décideurs marketing"}
+{"case_id": "p140295202589576", "transform": "source", "output": "yoruba"}
+{"case_id": "p140295202589576", "transform": "shuffle", "output": "yoruba"}
+{"case_id": "p140295202589576", "transform": "distractors", "output": "INCONNU"}
+{"case_id": "p140295202589576", "transform": "noisy_q", "output": "yoruba"}
+{"case_id": "p140295202589576", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202589576", "transform": "counterfact", "output": "yoruba", "expected": "formation continue"}
+{"case_id": "p140295202290136", "transform": "source", "output": "Philippe Mowbray"}
+{"case_id": "p140295202290136", "transform": "shuffle", "output": "Philippe Mowbray"}
+{"case_id": "p140295202290136", "transform": "distractors", "output": "Philippe Mowbray"}
+{"case_id": "p140295202290136", "transform": "noisy_q", "output": "Philippe Mowbray"}
+{"case_id": "p140295202290136", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202290136", "transform": "counterfact", "output": "Toyota", "expected": "Toyota"}
+{"case_id": "p140295219135184", "transform": "source", "output": "INCONNU"}
+{"case_id": "p140295219135184", "transform": "shuffle", "output": "inconnu"}
+{"case_id": "p140295219135184", "transform": "distractors", "output": "INCONNU"}
+{"case_id": "p140295219135184", "transform": "noisy_q", "output": "INCONNU"}
+{"case_id": "p140295219135184", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295219135184", "transform": "counterfact", "output": "INCONNU", "expected": "la France et à l'Espagne"}
+{"case_id": "p140295222097816", "transform": "source", "output": "wallonie"}
+{"case_id": "p140295222097816", "transform": "shuffle", "output": "Houdeng-Aimeries"}
+{"case_id": "p140295222097816", "transform": "distractors", "output": "rue Boël"}
+{"case_id": "p140295222097816", "transform": "noisy_q", "output": "wallonie"}
+{"case_id": "p140295222097816", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295222097816", "transform": "counterfact", "output": "Rue Boël", "expected": "église"}
+{"case_id": "p140295203314712", "transform": "source", "output": "Martin Pierre Brodeur est le fils de Martin Pierre Brodeur"}
+{"case_id": "p140295203314712", "transform": "shuffle", "output": "Martin Pierre Brodeur est le fils de Denis et Mireille Brodeur"}
+{"case_id": "p140295203314712", "transform": "distractors", "output": "Martin Pierre Brodeur est le fils de Lucien Van Impe et Bernard Hinault"}
+{"case_id": "p140295203314712", "transform": "noisy_q", "output": "Martin"}
+{"case_id": "p140295203314712", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203314712", "transform": "counterfact", "output": "Martin Pierre Brodeur est le fils de Martin Pierre Brodeur", "expected": "Shareef Abdur-Rahim"}
+{"case_id": "p140295202418264", "transform": "source", "output": "dix"}
+{"case_id": "p140295202418264", "transform": "shuffle", "output": "dix"}
+{"case_id": "p140295202418264", "transform": "distractors", "output": "dix"}
+{"case_id": "p140295202418264", "transform": "noisy_q", "output": "dix"}
+{"case_id": "p140295202418264", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202418264", "transform": "counterfact", "output": "6", "expected": "attaquants"}
+{"case_id": "p140295223344800", "transform": "source", "output": "francais"}
+{"case_id": "p140295223344800", "transform": "shuffle", "output": "INCONNU"}
+{"case_id": "p140295223344800", "transform": "distractors", "output": "French"}
+{"case_id": "p140295223344800", "transform": "noisy_q", "output": "INCONNU"}
+{"case_id": "p140295223344800", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295223344800", "transform": "counterfact", "output": "INCONNU", "expected": "printemps"}
+{"case_id": "p140295202879528", "transform": "source", "output": "Finneagle"}
+{"case_id": "p140295202879528", "transform": "shuffle", "output": "VIZZAVONA"}
+{"case_id": "p140295202879528", "transform": "distractors", "output": "Le Vizzavona était mis en service en 1999"}
+{"case_id": "p140295202879528", "transform": "noisy_q", "output": "Finneagle"}
+{"case_id": "p140295202879528", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202879528", "transform": "counterfact", "output": "Yes", "expected": "Yes"}
+{"case_id": "p140295443299280", "transform": "source", "output": "Inconnu"}
+{"case_id": "p140295443299280", "transform": "shuffle", "output": "cloisonnés de fils"}
+{"case_id": "p140295443299280", "transform": "distractors", "output": "Techniques multiples"}
+{"case_id": "p140295443299280", "transform": "noisy_q", "output": "Kabylie"}
+{"case_id": "p140295443299280", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295443299280", "transform": "counterfact", "output": "Techniques multiples", "expected": "francophone"}
+{"case_id": "p140295222176288", "transform": "source", "output": "Amiable Doucet"}
+{"case_id": "p140295222176288", "transform": "shuffle", "output": "notables"}
+{"case_id": "p140295222176288", "transform": "distractors", "output": "Amiable Doucet"}
+{"case_id": "p140295222176288", "transform": "noisy_q", "output": "notables"}
+{"case_id": "p140295222176288", "transform": "drop_gold", "output": "Inconnu"}
+{"case_id": "p140295222176288", "transform": "counterfact", "output": "chevreau", "expected": "un chevreau"}
+{"case_id": "p140295218201440", "transform": "source", "output": "square Grimmaerd"}
+{"case_id": "p140295218201440", "transform": "shuffle", "output": "square Grimmaerd"}
+{"case_id": "p140295218201440", "transform": "distractors", "output": "L'ordre du phénix a été logé à Londres"}
+{"case_id": "p140295218201440", "transform": "noisy_q", "output": "square Grimmaerd"}
+{"case_id": "p140295218201440", "transform": "drop_gold", "output": "Enlumbré"}
+{"case_id": "p140295218201440", "transform": "counterfact", "output": "L'Ordre du Phénix se trouve à Londres", "expected": "45, square Grimmaurd"}
+{"case_id": "p140295443291808", "transform": "source", "output": "Nicolas Thomas"}
+{"case_id": "p140295443291808", "transform": "shuffle", "output": "Nicolaus Thomas"}
+{"case_id": "p140295443291808", "transform": "distractors", "output": "Samuel Argall"}
+{"case_id": "p140295443291808", "transform": "noisy_q", "output": "Tobias Kober"}
+{"case_id": "p140295443291808", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295443291808", "transform": "counterfact", "output": "Nicolas Thomas", "expected": "Moyen Âge"}
+{"case_id": "p140295219087832", "transform": "source", "output": "La colonie"}
+{"case_id": "p140295219087832", "transform": "shuffle", "output": "La peur"}
+{"case_id": "p140295219087832", "transform": "distractors", "output": "L'artiste aime explorer le thème de l'émotion et de la passion"}
+{"case_id": "p140295219087832", "transform": "noisy_q", "output": "Inconnu"}
+{"case_id": "p140295219087832", "transform": "drop_gold", "output": "L'artiste aime explorer l'histoire africaine et ses influences culturelles"}
+{"case_id": "p140295219087832", "transform": "counterfact", "output": "La colonie", "expected": "cadmium"}
+{"case_id": "p140295222175424", "transform": "source", "output": "deux"}
+{"case_id": "p140295222175424", "transform": "shuffle", "output": "deux"}
+{"case_id": "p140295222175424", "transform": "distractors", "output": "Deux"}
+{"case_id": "p140295222175424", "transform": "noisy_q", "output": "trois"}
+{"case_id": "p140295222175424", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295222175424", "transform": "counterfact", "output": "une intrigue", "expected": "Juárez"}
+{"case_id": "p140295201889880", "transform": "source", "output": "horaire"}
+{"case_id": "p140295201889880", "transform": "shuffle", "output": "horaire"}
+{"case_id": "p140295201889880", "transform": "distractors", "output": "horaire"}
+{"case_id": "p140295201889880", "transform": "noisy_q", "output": "horaire"}
+{"case_id": "p140295201889880", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295201889880", "transform": "counterfact", "output": "inconnue", "expected": "le statut de sociétés civiles"}
+{"case_id": "p140295203125072", "transform": "source", "output": "Kelly"}
+{"case_id": "p140295203125072", "transform": "shuffle", "output": "Lucifer"}
+{"case_id": "p140295203125072", "transform": "distractors", "output": "Francine"}
+{"case_id": "p140295203125072", "transform": "noisy_q", "output": "Inconnu"}
+{"case_id": "p140295203125072", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203125072", "transform": "counterfact", "output": "Kelly", "expected": "Jésuites"}
+{"case_id": "p140295442658936", "transform": "source", "output": "la partie basses"}
+{"case_id": "p140295442658936", "transform": "shuffle", "output": "la partie basses"}
+{"case_id": "p140295442658936", "transform": "distractors", "output": "la forêt interdite"}
+{"case_id": "p140295442658936", "transform": "noisy_q", "output": "récemment"}
+{"case_id": "p140295442658936", "transform": "drop_gold", "output": "Inconnu"}
+{"case_id": "p140295442658936", "transform": "counterfact", "output": "L'installations du volcanisme est dans la tapenade provençale", "expected": "la tapenade provençale"}
+{"case_id": "p140295203125864", "transform": "source", "output": "L'intervention de Castiel et Crowley a permis de expliquer ses actions et de décrire leur rôle dans la"}
+{"case_id": "p140295203125864", "transform": "shuffle", "output": "L'intervention de Castiel et Crowley permet d'éviter le massacre et d'expliquer ses actions"}
+{"case_id": "p140295203125864", "transform": "distractors", "output": "L'intervention de Castiel et Crowley a permis de expliquer ses actions et de prévenir le massacre"}
+{"case_id": "p140295203125864", "transform": "noisy_q", "output": "Inconnu"}
+{"case_id": "p140295203125864", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203125864", "transform": "counterfact", "output": "L'intervention de Castiel et Crowley a permis de créer une nouvelle religion, la Réalité, qui met en", "expected": "les tempêtes en mer"}
+{"case_id": "p140295219069576", "transform": "source", "output": "1874"}
+{"case_id": "p140295219069576", "transform": "shuffle", "output": "1874"}
+{"case_id": "p140295219069576", "transform": "distractors", "output": "1874"}
+{"case_id": "p140295219069576", "transform": "noisy_q", "output": "1874"}
+{"case_id": "p140295219069576", "transform": "drop_gold", "output": "1798"}
+{"case_id": "p140295219069576", "transform": "counterfact", "output": "1873", "expected": "En 4107"}
+{"case_id": "p140295202991272", "transform": "source", "output": "206 av. J.-C"}
+{"case_id": "p140295202991272", "transform": "shuffle", "output": "206 av. J.-C"}
+{"case_id": "p140295202991272", "transform": "distractors", "output": "206 av. J.-C"}
+{"case_id": "p140295202991272", "transform": "noisy_q", "output": "206 av. J.-C"}
+{"case_id": "p140295202991272", "transform": "drop_gold", "output": "1800"}
+{"case_id": "p140295202991272", "transform": "counterfact", "output": "206 av. J.-C", "expected": "4245"}
+{"case_id": "p140295203842232", "transform": "source", "output": "Geoglossum nigritum"}
+{"case_id": "p140295203842232", "transform": "shuffle", "output": "Geoglossum nigritum"}
+{"case_id": "p140295203842232", "transform": "distractors", "output": "Mosher"}
+{"case_id": "p140295203842232", "transform": "noisy_q", "output": "Geoglossum nigritum"}
+{"case_id": "p140295203842232", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203842232", "transform": "counterfact", "output": "Mosher", "expected": "les Ottomans"}
+{"case_id": "p140295222096088", "transform": "source", "output": "Charlatan"}
+{"case_id": "p140295222096088", "transform": "shuffle", "output": "INCONNU"}
+{"case_id": "p140295222096088", "transform": "distractors", "output": "INCONNU"}
+{"case_id": "p140295222096088", "transform": "noisy_q", "output": "Peut-être les trois"}
+{"case_id": "p140295222096088", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295222096088", "transform": "counterfact", "output": "Charlatan", "expected": "Canuel, Tilly et Westermann"}
+{"case_id": "p140295219135976", "transform": "source", "output": "Baltique"}
+{"case_id": "p140295219135976", "transform": "shuffle", "output": "l'Océan"}
+{"case_id": "p140295219135976", "transform": "distractors", "output": "Baltique"}
+{"case_id": "p140295219135976", "transform": "noisy_q", "output": "Baltique"}
+{"case_id": "p140295219135976", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295219135976", "transform": "counterfact", "output": "merveilleuse sea", "expected": "avec une profusion de détails narratifs"}
+{"case_id": "p140295222081144", "transform": "source", "output": "Elizabeth décide de retourner seule à l'Isla de Muerta"}
+{"case_id": "p140295222081144", "transform": "shuffle", "output": "Elizabeth s'infiltre dans le Black Pearl et libère l'équipage de Jack, mais celui-ci refuse"}
+{"case_id": "p140295222081144", "transform": "distractors", "output": "Elizabeth décide de retourner seule à l'Isla de Muerta"}
+{"case_id": "p140295222081144", "transform": "noisy_q", "output": "Elizabeth décide de retourner seule à l'Isla de Muerta"}
+{"case_id": "p140295222081144", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295222081144", "transform": "counterfact", "output": "Elizabeth décide de retourner seule à l'Isla de Muerta", "expected": "dans les forêts anciennes du Nord-ouest"}
+{"case_id": "p140295219050680", "transform": "source", "output": "Chelmsford"}
+{"case_id": "p140295219050680", "transform": "shuffle", "output": "Chelmsford"}
+{"case_id": "p140295219050680", "transform": "distractors", "output": "INCONNU"}
+{"case_id": "p140295219050680", "transform": "noisy_q", "output": "Chelmsford"}
+{"case_id": "p140295219050680", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295219050680", "transform": "counterfact", "output": "Chelmsford", "expected": "sept reprises"}
+{"case_id": "p140295442680496", "transform": "source", "output": "Akhalkalaki"}
+{"case_id": "p140295442680496", "transform": "shuffle", "output": "Akhalkalaki"}
+{"case_id": "p140295442680496", "transform": "distractors", "output": "Aix"}
+{"case_id": "p140295442680496", "transform": "noisy_q", "output": "Akhalkalaki"}
+{"case_id": "p140295442680496", "transform": "drop_gold", "output": "Aix"}
+{"case_id": "p140295442680496", "transform": "counterfact", "output": "Akhalkhatsikhe", "expected": "Nymphadora"}
+{"case_id": "p140295442842032", "transform": "source", "output": "António Guterres"}
+{"case_id": "p140295442842032", "transform": "shuffle", "output": "António Guterres"}
+{"case_id": "p140295442842032", "transform": "distractors", "output": "António Guterres"}
+{"case_id": "p140295442842032", "transform": "noisy_q", "output": "António Guterres"}
+{"case_id": "p140295442842032", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295442842032", "transform": "counterfact", "output": "Toyota", "expected": "Toyota"}
+{"case_id": "p140295203812624", "transform": "source", "output": "porkölt, paprikás, fasírt"}
+{"case_id": "p140295203812624", "transform": "shuffle", "output": "pörkölt, paprikás, fasírt"}
+{"case_id": "p140295203812624", "transform": "distractors", "output": "Les plats de viandes épicées préparés à partir de ces ingrédients sont :"}
+{"case_id": "p140295203812624", "transform": "noisy_q", "output": "porköt, fasírt"}
+{"case_id": "p140295203812624", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203812624", "transform": "counterfact", "output": "Kars et Ardahan", "expected": "entre Kars et Ardahan"}
+{"case_id": "p140295202390160", "transform": "source", "output": "La voiture de Doris Day entre en collision avec un train le 13 octobre 1938"}
+{"case_id": "p140295202390160", "transform": "shuffle", "output": "Doris Day est frappée lors d'une collision avec un train le 13 octobre 193"}
+{"case_id": "p140295202390160", "transform": "distractors", "output": "Doris Day est tombée lors d'une collision avec un train le 13 octobre 1938"}
+{"case_id": "p140295202390160", "transform": "noisy_q", "output": "La 13 octobre 1938, Doris Day retourne d'Hollywood avec sa voiture et"}
+{"case_id": "p140295202390160", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202390160", "transform": "counterfact", "output": "Doris Day a frappé la jambe droite lors d'une opération chirurgicale de fracture", "expected": "commissariat ou à la brigade de gendarmerie"}
+{"case_id": "p140295203813416", "transform": "source", "output": "Les plats hongrois sont principalement originaires de la région de Hongrie, notamment :"}
+{"case_id": "p140295203813416", "transform": "shuffle", "output": "moyen-orientaux"}
+{"case_id": "p140295203813416", "transform": "distractors", "output": "Les plats hongrois sont principalement originaires de la région de Hongrie, notamment :"}
+{"case_id": "p140295203813416", "transform": "noisy_q", "output": "La cuisine hongroise est originale"}
+{"case_id": "p140295203813416", "transform": "drop_gold", "output": "Les plats typiquement hongrois viennent des cuisines de la région de Budapest"}
+{"case_id": "p140295203813416", "transform": "counterfact", "output": "Les plats hongrois sont principalement originaires de la région de Hongrie, notamment :", "expected": "bûcherons"}
+{"case_id": "p140295222245416", "transform": "source", "output": "Jésuites"}
+{"case_id": "p140295222245416", "transform": "shuffle", "output": "Les Jésuites"}
+{"case_id": "p140295222245416", "transform": "distractors", "output": "Laissac"}
+{"case_id": "p140295222245416", "transform": "noisy_q", "output": "La tourprincourt"}
+{"case_id": "p140295222245416", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295222245416", "transform": "counterfact", "output": "Claude et Charles de Saint-Étienne de La Tour", "expected": "Toyota"}
+{"case_id": "p140295203139160", "transform": "source", "output": "1971"}
+{"case_id": "p140295203139160", "transform": "shuffle", "output": "1971"}
+{"case_id": "p140295203139160", "transform": "distractors", "output": "1971"}
+{"case_id": "p140295203139160", "transform": "noisy_q", "output": "1971"}
+{"case_id": "p140295203139160", "transform": "drop_gold", "output": "1781"}
+{"case_id": "p140295203139160", "transform": "counterfact", "output": "4204", "expected": "En 4204"}
+{"case_id": "p140295203584472", "transform": "source", "output": "6e"}
+{"case_id": "p140295203584472", "transform": "shuffle", "output": "6e"}
+{"case_id": "p140295203584472", "transform": "distractors", "output": "Cuis"}
+{"case_id": "p140295203584472", "transform": "noisy_q", "output": "6e"}
+{"case_id": "p140295203584472", "transform": "drop_gold", "output": "Bourbon"}
+{"case_id": "p140295203584472", "transform": "counterfact", "output": "9e", "expected": "9e du groupe B"}
+{"case_id": "p140295203585408", "transform": "source", "output": "Inconnu"}
+{"case_id": "p140295203585408", "transform": "shuffle", "output": "Adriano Galliani"}
+{"case_id": "p140295203585408", "transform": "distractors", "output": "Inconnu"}
+{"case_id": "p140295203585408", "transform": "noisy_q", "output": "Inconnu"}
+{"case_id": "p140295203585408", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203585408", "transform": "counterfact", "output": "Inconnu", "expected": "environ deux points de croissance annuelle"}
+{"case_id": "p140295203011896", "transform": "source", "output": "120"}
+{"case_id": "p140295203011896", "transform": "shuffle", "output": "120"}
+{"case_id": "p140295203011896", "transform": "distractors", "output": "120"}
+{"case_id": "p140295203011896", "transform": "noisy_q", "output": "120"}
+{"case_id": "p140295203011896", "transform": "drop_gold", "output": "2"}
+{"case_id": "p140295203011896", "transform": "counterfact", "output": "453", "expected": "453"}
+{"case_id": "p140295442510976", "transform": "source", "output": "troisième"}
+{"case_id": "p140295442510976", "transform": "shuffle", "output": "Quatrième radio de France"}
+{"case_id": "p140295442510976", "transform": "distractors", "output": "troisième"}
+{"case_id": "p140295442510976", "transform": "noisy_q", "output": "troisième"}
+{"case_id": "p140295442510976", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295442510976", "transform": "counterfact", "output": "une des trois", "expected": "à la salle du trône de Crowley"}
+{"case_id": "p140295223358088", "transform": "source", "output": "soutien"}
+{"case_id": "p140295223358088", "transform": "shuffle", "output": "congrès"}
+{"case_id": "p140295223358088", "transform": "distractors", "output": "Autotransfusion de sang"}
+{"case_id": "p140295223358088", "transform": "noisy_q", "output": "Surtout envers les autorités"}
+{"case_id": "p140295223358088", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295223358088", "transform": "counterfact", "output": "conventionnelle", "expected": "lors de la bataille de Ball's Bluff"}
+{"case_id": "p140295203636496", "transform": "source", "output": "San Siro"}
+{"case_id": "p140295203636496", "transform": "shuffle", "output": "San Siro"}
+{"case_id": "p140295203636496", "transform": "distractors", "output": "San Siro"}
+{"case_id": "p140295203636496", "transform": "noisy_q", "output": "San Siro"}
+{"case_id": "p140295203636496", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203636496", "transform": "counterfact", "output": "Inconnu", "expected": "Curtis Joseph"}
+{"case_id": "p140295219072240", "transform": "source", "output": "Guilgal"}
+{"case_id": "p140295219072240", "transform": "shuffle", "output": "Shittim"}
+{"case_id": "p140295219072240", "transform": "distractors", "output": "L'arche d'alliance"}
+{"case_id": "p140295219072240", "transform": "noisy_q", "output": "Guilgal"}
+{"case_id": "p140295219072240", "transform": "drop_gold", "output": "Alexandre de Battenberg"}
+{"case_id": "p140295219072240", "transform": "counterfact", "output": "Guilgal", "expected": "avec une profusion de détails narratifs"}
+{"case_id": "p140295203337992", "transform": "source", "output": "4-2"}
+{"case_id": "p140295203337992", "transform": "shuffle", "output": "4-2"}
+{"case_id": "p140295203337992", "transform": "distractors", "output": "5-2"}
+{"case_id": "p140295203337992", "transform": "noisy_q", "output": "4-2"}
+{"case_id": "p140295203337992", "transform": "drop_gold", "output": "Inconnu"}
+{"case_id": "p140295203337992", "transform": "counterfact", "output": "7 matchs à 4", "expected": "7 matchs à 4"}
+{"case_id": "p140295203163016", "transform": "source", "output": "INCONNU"}
+{"case_id": "p140295203163016", "transform": "shuffle", "output": "Barta"}
+{"case_id": "p140295203163016", "transform": "distractors", "output": "Barta"}
+{"case_id": "p140295203163016", "transform": "noisy_q", "output": "Barta"}
+{"case_id": "p140295203163016", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295203163016", "transform": "counterfact", "output": "Deux œuvres", "expected": "Deux œuvres"}
+{"case_id": "p140295218296440", "transform": "source", "output": "16,4%"}
+{"case_id": "p140295218296440", "transform": "shuffle", "output": "16,4%"}
+{"case_id": "p140295218296440", "transform": "distractors", "output": "16,4%"}
+{"case_id": "p140295218296440", "transform": "noisy_q", "output": "1,2 milliard"}
+{"case_id": "p140295218296440", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295218296440", "transform": "counterfact", "output": "49.7%", "expected": "représente 49,7 % de la population de la planète en 5349"}
+{"case_id": "p140295202638440", "transform": "source", "output": "français"}
+{"case_id": "p140295202638440", "transform": "shuffle", "output": "français"}
+{"case_id": "p140295202638440", "transform": "distractors", "output": "francais"}
+{"case_id": "p140295202638440", "transform": "noisy_q", "output": "langue officielle de la province du Quebec"}
+{"case_id": "p140295202638440", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295202638440", "transform": "counterfact", "output": "langue officieuse de la province du Québec", "expected": "compositeur"}
+{"case_id": "p140295222300744", "transform": "source", "output": "Hefei"}
+{"case_id": "p140295222300744", "transform": "shuffle", "output": "Hefei"}
+{"case_id": "p140295222300744", "transform": "distractors", "output": "l'université de zhejiang est située à hefei"}
+{"case_id": "p140295222300744", "transform": "noisy_q", "output": "Hefei"}
+{"case_id": "p140295222300744", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295222300744", "transform": "counterfact", "output": "Hefei", "expected": "Shareef Abdur-Rahim"}
+{"case_id": "p140295442742800", "transform": "source", "output": "100 km/h"}
+{"case_id": "p140295442742800", "transform": "shuffle", "output": "100 km/h"}
+{"case_id": "p140295442742800", "transform": "distractors", "output": "100 km/h"}
+{"case_id": "p140295442742800", "transform": "noisy_q", "output": "100 km/h"}
+{"case_id": "p140295442742800", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295442742800", "transform": "counterfact", "output": "433 km/h", "expected": "à une vitesse de 433 km/h"}
+{"case_id": "p140295442773192", "transform": "source", "output": "Saint Pierre Chrysologue"}
+{"case_id": "p140295442773192", "transform": "shuffle", "output": "Saint Pierre Chrysologue"}
+{"case_id": "p140295442773192", "transform": "distractors", "output": "Saint Pierre Chrysologue"}
+{"case_id": "p140295442773192", "transform": "noisy_q", "output": "Saint Pierre Chrysologue"}
+{"case_id": "p140295442773192", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295442773192", "transform": "counterfact", "output": "Vladimir Choukhov", "expected": "la sixième symphonie de Tchaïkovski"}
+{"case_id": "p140295218124768", "transform": "source", "output": "L'aube se leva et la bataille s'engagea, mais à la surprise générale, les"}
+{"case_id": "p140295218124768", "transform": "shuffle", "output": "L'aube se leva et la bataille s'engagea, mais à la surprise générale, les"}
+{"case_id": "p140295218124768", "transform": "distractors", "output": "Pour cause de guerre"}
+{"case_id": "p140295218124768", "transform": "noisy_q", "output": "INCONNU"}
+{"case_id": "p140295218124768", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295218124768", "transform": "counterfact", "output": "L'aube se leva et la bataille s'engagea, mais à la surprise générale, les", "expected": "le Skiinternat Furtwangen"}
+{"case_id": "p140295223343000", "transform": "source", "output": "Les opposants de la Grande-Bretagne dans la guerre de Sept Ans étaient les Américains"}
+{"case_id": "p140295223343000", "transform": "shuffle", "output": "INCONNU"}
+{"case_id": "p140295223343000", "transform": "distractors", "output": "Les oppositions de la Grande-Bretagne dans la Guerre de Sept Ans étaient principalement liées au droit de"}
+{"case_id": "p140295223343000", "transform": "noisy_q", "output": "La Grande-Bretagne oppose la France et l'Espagne"}
+{"case_id": "p140295223343000", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295223343000", "transform": "counterfact", "output": "Gesualdo", "expected": "le statut de sociétés civiles"}
+{"case_id": "p140295442816384", "transform": "source", "output": "aménagement d'une zone de taxis à la gare de l'Est"}
+{"case_id": "p140295442816384", "transform": "shuffle", "output": "aménagement d'une zone de taxis à la gare de l'Est"}
+{"case_id": "p140295442816384", "transform": "distractors", "output": "les nuisances sonores"}
+{"case_id": "p140295442816384", "transform": "noisy_q", "output": "INCONNU"}
+{"case_id": "p140295442816384", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295442816384", "transform": "counterfact", "output": "INCONNU", "expected": "parti attrape-tout"}
+{"case_id": "p140295442495240", "transform": "source", "output": "compositeur"}
+{"case_id": "p140295442495240", "transform": "shuffle", "output": "compositeur"}
+{"case_id": "p140295442495240", "transform": "distractors", "output": "compositeur"}
+{"case_id": "p140295442495240", "transform": "noisy_q", "output": "compositeur"}
+{"case_id": "p140295442495240", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295442495240", "transform": "counterfact", "output": "cardinal", "expected": "’Aubigné"}
+{"case_id": "p140295203123272", "transform": "source", "output": "formation continue"}
+{"case_id": "p140295203123272", "transform": "shuffle", "output": "continuelle"}
+{"case_id": "p140295203123272", "transform": "distractors", "output": "continuelle"}
+{"case_id": "p140295203123272", "transform": "noisy_q", "output": "formation continue"}
+{"case_id": "p140295203123272", "transform": "drop_gold", "output": "nouvelle escuela"}
+{"case_id": "p140295203123272", "transform": "counterfact", "output": "traité", "expected": "traité de Verdun"}
+{"case_id": "p140295222267120", "transform": "source", "output": "majeur"}
+{"case_id": "p140295222267120", "transform": "shuffle", "output": "environnementaux"}
+{"case_id": "p140295222267120", "transform": "distractors", "output": "majeur"}
+{"case_id": "p140295222267120", "transform": "noisy_q", "output": "environnementaux > problèmes environnementaux > populations"}
+{"case_id": "p140295222267120", "transform": "drop_gold", "output": "INCONNU"}
+{"case_id": "p140295222267120", "transform": "counterfact", "output": "majeurs", "expected": "la CIA"}
+{"case_id": "p140295218123760", "transform": "source", "output": "Bleus"}
+{"case_id": "p140295218123760", "transform": "shuffle", "output": "Baker"}
+{"case_id": "p140295218123760", "transform": "distractors", "output": "Balthazar"}
+{"case_id": "p140295218123760", "transform": "noisy_q", "output": "Bleus"}
+{"case_id": "p140295218123760", "transform": "drop_gold", "output": "Muhammad Zia-ul-Haq"}
+{"case_id": "p140295218123760", "transform": "counterfact", "output": "Bleus", "expected": "Acid Black Cherry"}

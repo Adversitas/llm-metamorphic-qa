@@ -1,0 +1,8 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "prompt": "lenient",
+  "n_prompts": 1800,
+  "prompt_tokens": 1389702,
+  "gpu_seconds": 629.7,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+}
